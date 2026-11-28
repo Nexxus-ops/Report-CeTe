@@ -654,6 +654,59 @@ El flujo integrado de AV2 se documenta en [Swagger](https://cete-api-av2.onrende
 
 La captura de Swagger en [5.1.4](#514-software-deployment-configuration) muestra los servicios publicados. El commit [`4df092e`](https://github.com/Nexxus-ops/CeTe-Api/commit/4df092e49cef5033476add1c7b2caf410d35eac9) integra los controladores, recursos y resultados tipados sin cambiar las rutas consumidas por el frontend. La [boleta del recorrido de prueba](AV2/evidence/receipt-document.png) muestra el resultado del contrato de consulta desde la aplicación.
 
+##### Verificación posterior de la documentación en Scalar
+
+Como corrección posterior a AV2, la documentación interactiva se abrió en `/scalar/v1` con el contrato OpenAPI de la API. Las 26 operaciones de negocio documentadas se capturaron en Scalar ejecutado localmente el 27/11/2026. Cada pantalla muestra el método, la ruta, los parámetros o el cuerpo que aplican y un ejemplo generado a partir del esquema. La suite HTTP se ejecutó con Docker Compose y PostgreSQL 17 sobre datos ficticios. Comprobó autenticación, inventario, recepción, ventas, boletas y despachos. La [referencia pública de Scalar](https://cete-api-av2.onrender.com/scalar/v1) cargó tras desplegar la revisión [e080b00](https://github.com/Nexxus-ops/CeTe-Api/commit/e080b006037a1a5bf4bb7e1fcc78d79a61492e3a) en Render. También se verificaron las 26 operaciones del contrato publicado, el estado de PostgreSQL y el acceso desde el origen del frontend.
+
+**Compra**
+
+![Scalar con el método POST para crear una compra](AV2/evidence/scalar-purchases.png)
+
+**Recepción**
+
+![Scalar con el método POST para recibir una compra](AV2/evidence/scalar-receive.png)
+
+**Venta**
+
+![Scalar con el método POST para confirmar una venta](AV2/evidence/scalar-sales.png)
+
+**Consulta de boleta**
+
+![Scalar con el método GET para consultar la boleta histórica](AV2/evidence/scalar-receipt.png)
+
+**Despacho**
+
+![Scalar con el método POST para crear un despacho](AV2/evidence/scalar-dispatches.png)
+
+| Módulo | Operación | Evidencia en Scalar |
+| :--- | :--- | :--- |
+| Analytics | `GET /api/v1/analytics/dashboard` | [Ver captura](AV2/evidence/scalar-get-analytics-dashboard.png) |
+| Identity | `POST /api/v1/authentication/sign-in` | [Ver captura](AV2/evidence/scalar-post-authentication-sign-in.png) |
+| Identity | `POST /api/v1/authentication/sign-out` | [Ver captura](AV2/evidence/scalar-post-authentication-sign-out.png) |
+| Identity | `POST /api/v1/authentication/sign-up` | [Ver captura](AV2/evidence/scalar-post-authentication-sign-up.png) |
+| Identity | `GET /api/v1/users` | [Ver captura](AV2/evidence/scalar-get-users.png) |
+| Identity | `POST /api/v1/users` | [Ver captura](AV2/evidence/scalar-post-users.png) |
+| Integrations | `GET /api/v1/integrations/exchange-rates` | [Ver captura](AV2/evidence/scalar-get-integrations-exchange-rates.png) |
+| Inventory | `GET /api/v1/inventory` | [Ver captura](AV2/evidence/scalar-get-inventory.png) |
+| Inventory | `POST /api/v1/inventory` | [Ver captura](AV2/evidence/scalar-post-inventory.png) |
+| Inventory | `DELETE /api/v1/inventory/{id}` | [Ver captura](AV2/evidence/scalar-delete-inventory-id.png) |
+| Inventory | `PUT /api/v1/inventory/{id}` | [Ver captura](AV2/evidence/scalar-put-inventory-id.png) |
+| Inventory | `POST /api/v1/inventory/{id}/entries` | [Ver captura](AV2/evidence/scalar-post-inventory-id-entries.png) |
+| Inventory | `POST /api/v1/inventory/{id}/exits` | [Ver captura](AV2/evidence/scalar-post-inventory-id-exits.png) |
+| Inventory | `GET /api/v1/inventory/{id}/history` | [Ver captura](AV2/evidence/scalar-get-inventory-id-history.png) |
+| Inventory | `GET /api/v1/warehouses` | [Ver captura](AV2/evidence/scalar-get-warehouses.png) |
+| Logistics | `GET /api/v1/dispatches` | [Ver captura](AV2/evidence/scalar-get-dispatches.png) |
+| Logistics | `POST /api/v1/dispatches` | [Ver captura](AV2/evidence/scalar-dispatches.png) |
+| Logistics | `PUT /api/v1/dispatches/{id}` | [Ver captura](AV2/evidence/scalar-put-dispatches-id.png) |
+| Logistics | `POST /api/v1/dispatches/{id}/incidents` | [Ver captura](AV2/evidence/scalar-post-dispatches-id-incidents.png) |
+| Procurement | `GET /api/v1/purchases` | [Ver captura](AV2/evidence/scalar-get-purchases.png) |
+| Procurement | `POST /api/v1/purchases` | [Ver captura](AV2/evidence/scalar-purchases.png) |
+| Procurement | `POST /api/v1/purchases/{id}/receive` | [Ver captura](AV2/evidence/scalar-receive.png) |
+| Sales | `GET /api/v1/sales` | [Ver captura](AV2/evidence/scalar-get-sales.png) |
+| Sales | `POST /api/v1/sales` | [Ver captura](AV2/evidence/scalar-sales.png) |
+| Sales | `PATCH /api/v1/sales/{id}/cancel` | [Ver captura](AV2/evidence/scalar-patch-sales-id-cancel.png) |
+| Sales | `GET /api/v1/sales/{id}/receipt` | [Ver captura](AV2/evidence/scalar-receipt.png) |
+
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 Docker Compose ejecuta API y PostgreSQL localmente. El mismo Dockerfile se publica en Render. La API, frontend y landing están publicados en Render. El recorrido público verifica registro, acceso, compra, recepción parcial, venta, selección por teclado, boleta, impresión y persistencia de idioma. Ver [resultados de ejecución](#5235-execution-evidence-for-sprint-review) y [commits del incremento](#5234-development-evidence-for-sprint-review). La base Free tiene vencimiento registrado para el **28/11/2026 a las 22:30, hora de Lima** (29/11/2026 a las 03:30 UTC).
@@ -803,6 +856,8 @@ Las cuatro primeras fichas conservan pendientes sus fechas, marcas de tiempo, du
 | Dueños y administradores | Jesús: evaluación histórica de la landing. | Raúl, Carmen y Nicol. | Tres fichas nuevas incorporadas al cierre AV2. La observación de uso y los metadatos audiovisuales se conservan con el alcance de cada ficha. |
 | Operarios de almacén | Luis: evaluación histórica de mockups en Figma. | Jaime: evaluación de la plataforma de prueba, incluida recepción parcial. | Una ficha nueva sobre la plataforma. Ampliar la muestra operativa con al menos dos participantes adicionales en TF para contrastar los hallazgos sobre la aplicación. |
 
+**Evidencia pendiente del segmento operativo.** La observación de AV2 solicita un video adicional. La próxima sesión debe mostrar a un operario usando la landing y la aplicación, con un enlace accesible para evaluación y marcas de tiempo para las tareas y los hallazgos. Para acreditar tres sesiones sobre la aplicación, tomando como base la entrevista a Jaime, hacen falta dos sesiones nuevas. Se mantiene la ficha de Luis como evidencia histórica del prototipo de Figma.
+
 El total acumulado es de **cuatro dueños/administradores y dos operarios**. No se suma la prueba histórica de Figma a la muestra de uso de la aplicación AV2. Las duraciones de los videos no son tiempos de ejecución de tareas ni permiten calcular los indicadores G1–G3. Los enlaces individuales de YouTube tampoco sustituyen el consolidado en Microsoft Stream y sus marcas de inicio.
 
 ### 5.3.3. Evaluaciones según heurísticas
@@ -910,6 +965,10 @@ Las capturas aportadas por Piero se incluyen en las fichas 5 y 6. Son capturas c
 ---
 
 ## 5.4. Video About-the-Product
+
+**Corrección posterior a AV2.** La landing publicada desde `master` incorpora el reproductor de YouTube y enlaces a los testimonios por segmento. La actualización está disponible en [Render](https://cete-landing-av2.onrender.com/#product-video) y en [GitHub Pages](https://nexxus-ops.github.io/nexxus-landing-page/#product-video). La dueña de negocio interviene en el [minuto 1:00](https://youtu.be/V49TZ5P5Rsk?t=60) y el operario de almacén en el [minuto 1:25](https://youtu.be/V49TZ5P5Rsk?t=85).
+
+![Vista local de la landing con el video y los testimonios de ambos segmentos](AV2/evidence/landing-product-testimonials.png)
 
 **[Ver About-the-Product AV2 de CeTe en YouTube](https://youtu.be/V49TZ5P5Rsk)**
 
