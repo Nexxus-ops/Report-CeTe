@@ -1560,7 +1560,7 @@ El nivel 2 distingue las unidades de ejecución y persistencia. En C4, «contene
 | Frontend | [cete-web-av2.onrender.com](https://cete-web-av2.onrender.com/) | Interfaz de operación autenticada. |
 | API | [Swagger](https://cete-api-av2.onrender.com/swagger) · [Health](https://cete-api-av2.onrender.com/health) | Contratos y estado de conexión a la base. |
 
-La evidencia de ejecución se encuentra en [5.2.3.5. Execution Evidence](05-Chapter-5.md#5235-execution-evidence-for-sprint-review). La base Free tiene vencimiento registrado para el **28/11/2026 a las 22:30, hora de Lima** (29/11/2026, 03:30 UTC). La continuidad posterior requiere respaldo y renovación o migración; el diagrama no implica disponibilidad permanente.
+La evidencia de ejecución se encuentra en [5.2.3.5. Execution Evidence](05-Chapter-5.md#5235-execution-evidence-for-sprint-review). El plan de PostgreSQL y la comprobación de conectividad se registran en [5.2.4.7. Software Deployment Evidence](05-Chapter-5.md#5247-software-deployment-evidence-for-sprint-review).
 
 ### 4.6.4. Software Architecture Components Diagrams
 
@@ -2465,7 +2465,7 @@ Como corrección posterior a AV2, la documentación interactiva se abrió en `/s
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-Docker Compose ejecuta API y PostgreSQL localmente. El mismo Dockerfile se publica en Render. La API, frontend y landing están publicados en Render. El recorrido público verifica registro, acceso, compra, recepción parcial, venta, selección por teclado, boleta, impresión y persistencia de idioma. Ver [resultados de ejecución](#5235-execution-evidence-for-sprint-review) y [commits del incremento](#5234-development-evidence-for-sprint-review). La base Free tiene vencimiento registrado para el **28/11/2026 a las 22:30, hora de Lima** (29/11/2026 a las 03:30 UTC).
+Docker Compose ejecuta API y PostgreSQL localmente. El mismo Dockerfile se publica en Render. La API, frontend y landing están publicados en Render. El recorrido público verifica registro, acceso, compra, recepción parcial, venta, selección por teclado, boleta, impresión y persistencia de idioma. Ver [resultados de ejecución](#5235-execution-evidence-for-sprint-review) y [commits del incremento](#5234-development-evidence-for-sprint-review). La fecha de vencimiento informada en este corte histórico para el plan Free fue el **28/11/2026 a las 22:30, hora de Lima** (29/11/2026 a las 03:30 UTC).
 
 | Producto | Rama y commit publicado | Fecha/hora de publicación (Lima) | Acceso |
 | :--- | :--- | :--- | :--- |
@@ -2473,7 +2473,7 @@ Docker Compose ejecuta API y PostgreSQL localmente. El mismo Dockerfile se publi
 | Frontend | `main` · [`ce72e6a`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/ce72e6a0c95f10a469232f4baeab1d0109405c95) | 12/11/2026 · 19:19 | [Aplicación](https://cete-web-av2.onrender.com/) |
 | Landing | `develop` · [`389ac46`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/389ac468182c5967406d22f48c4a7ff8b31201dc) | 12/11/2026 · 14:43 | [Landing](https://cete-landing-av2.onrender.com/) |
 
-**Respaldo comprobado.** El 12/11/2026 se exportó la base pública con `pg_dump` 17 en formato custom y TLS con verificación del servidor. El archivo se restauró con `pg_restore --exit-on-error` en un PostgreSQL 17 aislado: se recuperaron las 35 tablas y 67 claves foráneas, además de ventas, boletas y sesiones. La autorización de red externa se retiró al finalizar. El respaldo y su manifiesto SHA-256 se conservan de forma privada fuera de Git. Esta prueba acredita recuperación al momento de la copia; siguen pendientes una periodicidad de respaldo y la continuidad del servicio antes del vencimiento Free.
+**Respaldo comprobado.** El 12/11/2026 se exportó la base pública con `pg_dump` 17 en formato custom y TLS con verificación del servidor. El archivo se restauró con `pg_restore --exit-on-error` en un PostgreSQL 17 aislado: se recuperaron las 35 tablas y 67 claves foráneas, además de ventas, boletas y sesiones. La autorización de red externa se retiró al finalizar. El respaldo y su manifiesto SHA-256 se conservan de forma privada fuera de Git. Esta prueba acredita la recuperación al momento de la copia. La continuidad de PostgreSQL y el plan activo se documentan en [5.2.4.7](#5247-software-deployment-evidence-for-sprint-review).
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -2521,6 +2521,8 @@ Las horas-persona dimensionan el trabajo y los puntos reflejan la estimación de
 | Planificación, validación y retrospectiva | Diego Campoblanco | Piero, Darikson, Liz, Kevin | Seguimiento del backlog, revisión de PR, entrevistas y About-the-Team. |
 
 #### 5.2.4.3. Sprint Backlog 4
+
+El [tablero del Sprint 4 en GitHub Projects](https://github.com/orgs/Nexxus-ops/projects/2/views/1) se registró el **28/11/2026** con la vista **Seguimiento TF** y los mismos estados del Sprint 3. La [exportación de GitHub](TF/evidence/sprint4-board-2026-11-28.tsv) conserva el corte de las 12 tarjetas con responsable y esfuerzo estimado.
 
 Al corte del 28/11, el backlog reúne 5 tareas en **To Review** (28 h estimadas), 5 en **In Process** (22 h) y 2 en **To Do** (8 h). La distribución estimada es de 14 h para Piero, 10 h para Darikson, 10 h para Liz, 10 h para Kevin y 14 h para Diego.
 
@@ -2585,7 +2587,16 @@ Scalar se comprobó con la API de Sprint 4 en Docker. Las capturas muestran ejem
 | --- | --- | --- |
 | API y PostgreSQL en Docker Compose | CeTe-Api `8e27edd` | La API quedó disponible en `127.0.0.1:5080`, PostgreSQL pasó el control de salud y `/health` respondió `healthy`. |
 | Frontend y landing locales | FrontEnd-CeTe `70a91fd` y landing `feca9ac` | Compilación de Vue, ejecución integrada en navegador y verificación de la landing servida por HTTP local. |
-| Render | Entorno público de referencia | Accesos de CeTe para la verificación del despliegue. [API](https://cete-api-av2.onrender.com/health) · [Aplicación](https://cete-web-av2.onrender.com/) · [Landing](https://cete-landing-av2.onrender.com/) |
+
+**Verificación pública en Render · 28/11/2026, 22:46 (Lima).** La instancia PostgreSQL `cete-postgres-av2` está en el plan `0.1c-256mb`. La API respondió `healthy` después de la hora prevista de vencimiento del plan Free.
+
+| Producto | Rama y commit activo | Fecha/hora del despliegue (Lima) | Resultado |
+| :--- | :--- | :--- | :--- |
+| API | `main` · [`e080b00`](https://github.com/Nexxus-ops/CeTe-Api/commit/e080b006037a1a5bf4bb7e1fcc78d79a61492e3a) | 27/11/2026 · 20:20 | `/health` confirmó PostgreSQL. Se abrió Scalar y se consultó el contrato público de ventas. [Salud](https://cete-api-av2.onrender.com/health) · [Scalar](https://cete-api-av2.onrender.com/scalar/v1) |
+| Frontend | `main` · [`ce72e6a`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/ce72e6a0c95f10a469232f4baeab1d0109405c95) | 12/11/2026 · 19:18 | Cargaron los formularios de acceso y registro enlazados desde la landing. [Aplicación](https://cete-web-av2.onrender.com/) |
+| Landing | `master` · [`3a33196`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/3a3319656225f9637216782f380bf04232879c96) | 27/11/2026 · 20:20 | Se verificaron los enlaces a la aplicación y la presencia del About-the-Product. [Landing](https://cete-landing-av2.onrender.com/) |
+
+Las tres filas de Render corresponden a las revisiones activas al corte. El filtro por fechas y la confirmación de recepción del Sprint 4 se comprobaron en el entorno local descrito en [5.2.4.5](#5245-execution-evidence-for-sprint-review).
 
 El incremento está publicado para revisión en `feature-sprint4`. La secuencia de integración acordada es `develop` y luego las ramas de publicación `main` o `master`.
 
@@ -2593,7 +2604,13 @@ El incremento está publicado para revisión en `feature-sprint4`. La secuencia 
 
 Diego confirmó el inicio local del 18/11 y aceptó el reparto de la sección 5.2.4.2. La coordinación para revisar cambios une a Piero y Darikson en el contrato de Sales, a Liz y Kevin en la prueba de recepciones y a Diego con Piero en la siguiente ronda de validación. Los nombres del backlog identifican responsabilidades. La autoría de los cambios, la revisión y la aceptación se acreditan con el historial y las evidencias de cada integrante.
 
-La trazabilidad de la mejora de recepción conecta el hallazgo sobre el saldo, la historia `US41`, la tarea `S4-06` y la prueba en navegador. El registro de tareas del Sprint 4 se presenta en [5.2.4.3](#5243-sprint-backlog-4) y los cambios por repositorio en [5.2.4.4](#5244-development-evidence-for-sprint-review).
+| Observación / necesidad | Colaboración y decisión aplicada | Resultado verificable |
+| :--- | :--- | :--- |
+| Alinear el inicio local y las responsabilidades | Diego confirmó el 18/11 y el reparto por contexto. Kevin consolidó el alcance y las 58 horas-persona estimadas. | [Sprint Planning](#5241-sprint-planning-4) y [líderes y colaboradores](#5242-aspect-leaders-and-collaborators). |
+| Rastrear las mejoras desde el hallazgo hasta la prueba | El equipo priorizó filtro de ventas, acceso a la boleta y confirmación del saldo. El tablero registra las tareas y sus responsables. | [Tablero y corte de estados](#5243-sprint-backlog-4). La historia `US41` y la tarea `S4-06` enlazan el hallazgo con la [prueba de recepción](#5245-execution-evidence-for-sprint-review). |
+| Coordinar integración y verificación | El equipo acordó revisar `feature-sprint4` antes de integrarla a `develop` y luego a las ramas de publicación. | [Cambios por repositorio](#5244-development-evidence-for-sprint-review) y [revisiones activas en Render](#5247-software-deployment-evidence-for-sprint-review). |
+
+Los acuerdos de planificación e integración se registraron en [Project details del tablero](https://github.com/orgs/Nexxus-ops/projects/2/views/1?pane=info).
 
 ## 5.3. Validation Interviews
 
