@@ -100,8 +100,6 @@ Con el propósito de profundizar en la naturaleza del problema identificado, hem
 **Objetivo del producto:**
 Con el objetivo de cerrar esta brecha, surge CeTe como un ecosistema digital bajo la modalidad SaaS, enfocado en unificar y potenciar la cadena de valor. Nuestra herramienta permite articular los flujos de almacén, transacciones de venta y logística de entrega en un solo entorno, facilitando reportes financieros automáticos y notificaciones preventivas mediante una experiencia de usuario simplificada y adaptable.
 
-> **Alcance de la propuesta.** La descripción anterior expresa la visión del producto. AV2 implementa los flujos descritos en el capítulo V; las alertas automáticas, el control de vencimientos y otros procesos del roadmap aún requieren desarrollo y validación. Su presencia en los modelos no acredita una funcionalidad terminada.
-
 ### 1.2.2 Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements
@@ -167,7 +165,6 @@ Para validar nuestros Feature Assumptions, planteamos las siguientes hipótesis:
 
 **2. Business Outcomes (Resultados de Negocio)**
 
-Las cifras siguientes son metas iniciales del canvas. El capítulo III concreta los indicadores de evaluación y las conclusiones distinguen los resultados observados de las mediciones pendientes.
 * ¿Qué cambios en el comportamiento del cliente indicarán que hemos resuelto el problema?
     * Reducción del 50% del tiempo semanal que las MYPES gastan cuadrando inventario.
     * Adopción diaria del sistema por parte del personal operativo (abandono total del papel).

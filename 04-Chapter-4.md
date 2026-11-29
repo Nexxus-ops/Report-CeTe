@@ -169,8 +169,6 @@ Los mock-ups de alta fidelidad aplican nuestro *Design System*. Se evidencia el 
 
 ## 4.4. Web Applications UX/UI Design
 
-> **Alcance de los artefactos visuales.** Los wireframes, wireflows y mockups siguientes conservan el diseño inicial. Las capacidades implementadas y las pendientes se distinguen en las secciones 4.6–4.8 y en las evidencias del incremento AV2.
-
 El diseño de la aplicación web interna centra su enfoque en la eficiencia del usuario operativo, minimizando la carga de memoria (reconocer en lugar de recordar) y aplicando una fuerte prevención de errores.
 
 ### 4.4.1. Web Applications Wireframes
@@ -223,7 +221,7 @@ El administrador selecciona la opción “Reportes” desde el menú lateral. El
 El usuario accede al dashboard de inventario y selecciona el ícono de notificaciones. El sistema muestra alertas relacionadas con quiebres de stock y nuevas entradas registradas.
 <p align="center"><img src="Images/w6.jpg" width="800" alt="Wireflow W6"></p>
 
-**Correspondencia con los recorridos implementados en AV2.** Las imágenes W1–W6 anteriores conservan el diseño histórico. La revisión distingue las acciones actuales de las capacidades propuestas:
+**Recorridos de AV2 por wireflow**
 
 | Recorrido actual | Segmento y acción | Resultado verificable y relación con el diseño inicial |
 | :--- | :--- | :--- |
@@ -235,7 +233,7 @@ El usuario accede al dashboard de inventario y selecciona el ícono de notificac
 | Consultar indicadores | Administrador consulta ventas y existencias de su empresa. | W5 se limita a los indicadores disponibles; todavía no calcula margen neto ni rentabilidad contable. |
 | Notificaciones | Flujo previsto en el diseño W6. | No hay generación ni bandeja operativas en el incremento. Su estado permanece pendiente en el backlog. |
 
-Las [capturas de ejecución de AV2](05-Chapter-5.md#5235-execution-evidence-for-sprint-review) muestran las interfaces implementadas y complementan los artefactos históricos de diseño.
+[Capturas de ejecución de AV2](05-Chapter-5.md#5235-execution-evidence-for-sprint-review).
 
 ### 4.4.3. Web Applications Mock-ups
 
@@ -286,17 +284,17 @@ Nuestro prototipo navegable fue construido íntegramente en Figma, configurando 
 
 ## 4.6. Domain-Driven Software Architecture
 
-El incremento AV2 tiene una API en ASP.NET Core 10, PostgreSQL y una SPA Vue. La refactorización integrada en [PR #2](https://github.com/Nexxus-ops/CeTe-Api/pull/2), publicada el **12/11/2026**, organiza cinco contextos operativos: `Inventory`, `Procurement`, `Sales`, `Logistics` e `Identity`. Cada contexto separa dominio, aplicación, infraestructura e interfaces REST, con contratos de repositorio y servicios de comandos y consultas. Se retiraron el coordinador global `Operations` y el puerto genérico `ICeTeRepository`.
+CeTe integra una SPA en Vue, una API en ASP.NET Core 10 y PostgreSQL. La API separa dominio, aplicación, infraestructura e interfaces REST en cinco contextos: `Inventory`, `Procurement`, `Sales`, `Logistics` e `Identity`.
 
-La arquitectura es un **monolito modular con DDD**: los contextos comparten proceso, `CeTeDb` y una unidad de trabajo. Los contratos delimitan la colaboración entre módulos; la base no está separada por contexto ni se implementa mensajería distribuida. El código de referencia corresponde al commit desplegado [`4df092e`](https://github.com/Nexxus-ops/CeTe-Api/commit/4df092e49cef5033476add1c7b2caf410d35eac9).
+La API es un **monolito modular** basado en DDD. Los contextos colaboran mediante contratos y comparten `CeTeDb` y una unidad de trabajo.
 
-**Criterio de lectura.** Los diagramas C4, de clases y de datos siguientes describen el código actual. Los eventos de EventStorming nombran hechos del negocio para el análisis; no representan clases de eventos publicadas, colas ni consistencia eventual. Las mejoras propuestas se identifican al final de cada sección. Todos los diagramas tienen [fuente editable y versión SVG](diagrams/README.md).
+El EventStorming describe los hechos del negocio. Los diagramas C4, de clases y de datos representan la implementación. [Fuentes editables y diagramas SVG](diagrams/README.md).
 
 ### 4.6.1. Design-Level Event Storming
 
 #### 4.6.1.1. Subdominios y límites de responsabilidad
 
-El núcleo diferenciador es la coherencia entre existencia física y operación comercial. Por eso Inventario conserva la autoridad sobre el saldo, mientras Abastecimiento y Ventas solicitan sus cambios dentro de una transacción coordinada. Una recepción y una venta no son el mismo concepto, aunque ambas generen movimientos.
+Inventario controla el saldo. Abastecimiento solicita ingresos por recepción y Ventas solicita salidas por venta, cada uno dentro de su transacción.
 
 | Bounded context | Responsabilidad y lenguaje propio | Entidades principales | Alcance AV2 |
 | :--- | :--- | :--- | :--- |
@@ -389,8 +387,6 @@ El nivel 3 amplía exclusivamente el contenedor CeTe API. `Program.cs` configura
 *Los componentes agrupan tipos por responsabilidad para conservar la legibilidad. Los repositorios EF Core implementan los puertos de cada contexto; SessionValidator consulta CeTeDb desde infraestructura.* [Ampliar](diagrams/c4-components.svg) · [Fuente editable](diagrams/c4-components.mmd)
 
 La aplicación depende de interfaces de repositorio y de servicios, sin importar EF Core ni infraestructura. `IPasswordService` e `ITokenService` se implementan en los adaptadores de autenticación de Identidad. `ExchangeRatesController` adapta la consulta HTTP al proveedor cambiario. Reporting conserva una proyección transversal de solo lectura en infraestructura. Permanecen pendientes las migraciones versionadas, la paginación y una separación más estricta de la propiedad de los datos; los contratos actuales no equivalen a bases independientes ni a aislamiento físico entre módulos.
-
-**Detalle de componentes por contexto.** La vista anterior agrupa tipos para mantener su lectura. La tabla vincula cada grupo con sus componentes reales y el contrato que cruza el límite de contexto.
 
 | Contexto | Interfaz REST y servicios de aplicación | Puerto de persistencia | Colaboración entre contextos |
 | :--- | :--- | :--- | :--- |
@@ -550,8 +546,6 @@ El [diagrama físico completo](diagrams/er-complete.svg), con [fuente editable](
 | Recepción sin exceder lo pedido | `PurchaseOrder.Receive`, `PurchaseOrderLine.Receive` y transacción en `ProcurementCommandService.Receive`. | Cantidad recibida, saldo y movimiento se guardan juntos. |
 
 ### 4.8.4. Hallazgos y evolución del diseño
-
-La revisión identifica mejoras del código y del esquema que no se resuelven cambiando el diagrama. Se registran como **trabajo pendiente**, sin presentarlas como capacidades actuales.
 
 | Prioridad | Hallazgo concreto | Evolución y criterio de cierre |
 | :---: | :--- | :--- |

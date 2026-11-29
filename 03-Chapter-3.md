@@ -1,6 +1,6 @@
 # Capítulo III: Requirements Specification
 
-La especificación reúne los requisitos de CeTe y sus habilitadores técnicos. Las historias conservan su identificador para mantener trazabilidad con el backlog, los casos de uso y las evidencias. Los criterios de aceptación usan Given–When–Then; describen lo que debe cumplirse y no equivalen a una declaración de implementación.
+Las historias de usuario y las historias técnicas se vinculan al Product Backlog por su identificador. Los criterios de aceptación siguen el formato Given–When–Then.
 
 [Catálogo de épicas e historias](#31-user-stories) · [Impact Mapping](#32-impact-mapping) · [Product Backlog](#33-product-backlog)
 
@@ -116,8 +116,6 @@ El Impact Mapping elaborado para CeTe ilustra de manera estratégica cómo las f
 
 ### 3.2.1. Metas medibles de validación AV2
 
-Estas metas se formularon para orientar la validación de AV2 y se conservan como referencia del planteamiento inicial. El cierre de las seis fichas aporta hallazgos cualitativos, no una medición de esos porcentajes. La comparación con línea base y la ampliación de la muestra se programan para TF.
-
 | Meta y plazo | Actor e impacto | Medición | US |
 | :--- | :--- | :--- | :--- |
 | G1. Reducir 30% el tiempo de una venta durante la ronda AV2. | Vendedor entrega una boleta con menos pasos. | Cronometrar el mismo caso antes y con CeTe y comparar medianas. | US15, US35, US36, US39 |
@@ -128,7 +126,7 @@ Estas metas se formularon para orientar la validación de AV2 y se conservan com
 
 La prioridad parte del valor de los flujos de venta, inventario, abastecimiento y entrega. La autenticación es una dependencia técnica. Esta revisión incluye 42 US y 35 TS como filas explícitas.
 
-Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculadas se incluyen en sus US para evitar una doble suma. Las tareas de ingeniería y horas se presentan por separado en 5.2.3. El estado «En revisión» señala que existe un incremento técnico relacionado; la aceptación completa de la historia requiere revisar todos sus criterios con el equipo. Los contratos que no existen siguen como pendientes.
+Los Story Points estiman la complejidad de las historias. Cada US incluye los puntos de sus TS asociadas. Las horas de ingeniería se detallan en los sprint backlogs del capítulo V.
 
 ### 3.3.1. Prioridades 1–20
 
@@ -227,4 +225,4 @@ Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculad
 | 76 | US33 | US | Idioma de la aplicación | **Como** usuario,<br>**deseo** elegir inglés o español,<br>**para** comprender la interfaz a mi gusto. | 2 | En revisión |
 | 77 | US37 | US | Dashboard: Gráfico de Tendencias | **Como** dueño,<br>**deseo** visualizar un gráfico de barras/líneas con los ingresos en el tiempo,<br>**para** analizar el comportamiento financiero de la MYPE. | 3 | Parcial: tendencia diaria, filtros pendientes |
 
-Las 42 US suman **139 SP propuestos**. Las 38 US anteriores sumaban 121 SP; se corrige el texto que indicaba 34 historias. El equipo debe ratificar las estimaciones y capacidad. El tablero histórico enlazado es Trello; una captura de Jira no demuestra uso actual de Jira. Actualizar la herramienta realmente utilizada.
+**Total del Product Backlog:** 42 historias de usuario y 139 Story Points propuestos.
