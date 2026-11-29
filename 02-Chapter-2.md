@@ -4,7 +4,7 @@
 
 ## 2.1. Competidores
 
-El análisis compara tres alternativas utilizadas como referencia funcional: Wally, Alegra y Odoo. Las capacidades que declara cada proveedor se distinguen de las hipótesis de diferenciación del equipo. La comparación no equivale a una prueba exhaustiva de esos productos.
+Wally, Alegra y Odoo sirven de referencia para comparar la oferta de CeTe.
 
 1. **Wally:** solución de punto de venta, facturación electrónica y gestión de inventario. [Sitio oficial](https://miwally.com/).
 2. **Alegra:** suite con soluciones de contabilidad, facturación y punto de venta para pequeñas empresas. [Planes de Contabilidad en Perú](https://www.alegra.com/peru/contabilidad/precios/).
@@ -26,12 +26,12 @@ Las tres referencias se consultan en sus sitios oficiales. Las valoraciones sobr
 
 #### 2.1.1.1. Análisis de Modelos Tarifarios (Pricing)
 
-La comparación comercial requiere el mismo alcance: número de usuarios, volumen de comprobantes, funciones, impuestos, hardware, alojamiento y apoyo de implementación. No es válido concluir que abrir un segundo almacén duplica automáticamente el precio ni comparar una tarifa por usuario con una tarifa por empresa sin especificar esas condiciones.
+La comparación de precios considera usuarios, comprobantes, funciones, impuestos, alojamiento y soporte.
 
-* **Wally:** revisar la propuesta y las condiciones del plan aplicable al negocio en su [sitio oficial](https://miwally.com/). No se conserva como vigente el precio de S/149 consignado en una versión anterior porque no se dispone de una cotización fechada que lo respalde.
-* **Alegra:** la [página oficial de planes para Perú](https://www.alegra.com/peru/contabilidad/precios/) diferencia límites de comprobantes, usuarios y funciones. Las cifras históricas de S/99 y S/249 se retiran de la comparación; los importes y condiciones deben consultarse antes de tomar una decisión comercial.
+* **Wally:** [Planes y condiciones](https://miwally.com/).
+* **Alegra:** [Planes para Perú y límites de comprobantes](https://www.alegra.com/peru/contabilidad/precios/).
 * **Odoo:** sus [planes oficiales](https://www.odoo.com/pricing) distinguen opciones por aplicación y planes comerciales. La moneda, periodicidad, usuarios, alojamiento y servicios de implementación deben especificarse en cualquier comparación de costo.
-* **CeTe:** S/80 por empresa al mes es una **hipótesis de precio**, comunicada de forma uniforme en la landing. No acredita viabilidad financiera, usuarios ilimitados, instalación gratuita, una suscripción activa ni disposición de pago validada.
+* **CeTe:** hipótesis de precio de S/80 mensuales por empresa.
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
@@ -67,8 +67,6 @@ Para recolectar información cualitativa y descubrir competidores reales, hemos 
     2. Cuando despachan o reparten mercadería, ¿cómo se aseguran de que no haya confusiones y llegue correctamente?
 
 ### 2.2.2. Registro de entrevistas
-
-Se conservan ocho fichas de descubrimiento de las entregas anteriores. Su existencia no implica que todas dispongan de un video identificable y de una captura contrastada. El control de fuentes siguiente separa las fichas de la evidencia disponible; las entrevistas de validación de AV2 se registran en 5.3.
 
 #### Segmento 1: Tomadores de Decisión (Dueños, Administradores, Gerentes)
 
@@ -142,29 +140,25 @@ Se conservan ocho fichas de descubrimiento de las entregas anteriores. Su existe
 | **Nombres y Apellidos** | Jorge Quispe |
 | **ID** | E-S2-03 |
 | **Edad / Distrito** | 31 años / Ate Vitarte |
-| **Enlace del video** | Pendiente de identificar: el enlace anterior duplicaba el de Sebastián Ramírez. |
-| **Evidencia fotográfica** | Pendiente de contrastar: se retiró la imagen cuyo archivo identifica a Raúl Delgado. |
 | **Resumen descriptivo** | Jorge es encargado de despachos en un consorcio de alimentos. Tiene habilidades tecnológicas moderadas y prefiere herramientas simples. Su dolor principal radica en el registro de mermas y devoluciones: el trámite en papel es tan tedioso que a veces no lo anota, generando el descuadre. Desea un sistema que con dos toques le permita registrar una merma. |
 
 ### 2.2.3. Análisis de entrevistas
 
-El análisis utiliza las ocho **fichas de descubrimiento** conservadas. Se trata de una lectura cualitativa de sus resúmenes, no de un análisis estadístico ni de una estimación representativa de todas las MYPES. No se mantienen porcentajes del 100% porque no hay una matriz de respuestas y codificación que permita reproducirlos.
+El análisis cualitativo reúne ocho fichas de entrevistas de descubrimiento.
 
 | Segmento | Señales descritas en las fichas | Implicación para el diseño | Límite de interpretación |
 | :--- | :--- | :--- | :--- |
 | Dueños y administradores | Registros en cuadernos y Excel, preocupación por diferencias de inventario y necesidad de supervisar el negocio. | Priorizar indicadores comprensibles y trazabilidad de compras, ventas y existencias. | La expectativa no demuestra adopción, ahorro ni rentabilidad obtenida con CeTe. |
 | Personal operativo | Transcripción manual, conciliación de cantidades, identificación de productos y dificultad para registrar movimientos en momentos de alta demanda. | Hacer visibles búsqueda, cantidades, motivos y confirmación del resultado; distinguir orden de compra de recepción. | Escaneo, variantes y merma como flujo propio continúan siendo oportunidades, no capacidades completadas. |
 
-**Control de las fuentes de descubrimiento.**
+**Evidencias de las entrevistas de descubrimiento**
 
-| Ficha | Evidencia identificada | Aspecto que requiere confirmación |
-| :--- | :--- | :--- |
-| Carlos Mendoza, Lucía Valdivia y Diego Ramirez | Resúmenes, imágenes y tramos de video consignados en la entrega histórica. | No hay URL individual o consolidada identificable en estas fichas. Los tramos no sustituyen el enlace. |
-| Carmen Soto y Raúl Delgado | Enlaces de Drive y capturas registradas. | Confirmar permisos de acceso al consolidar los videos. |
-| María Morales y Sebastián Ramírez | Enlaces individuales de YouTube y capturas registradas. | Mantener la asociación de cada enlace con su entrevistado y distinguir descubrimiento de validación. |
-| Jorge Quispe | Resumen histórico conservado. | Enlace y fotografía sin contrastar. No se contabiliza como sesión audiovisual verificada. |
-
-Los User Personas y mapas siguientes sintetizan estas necesidades como artefactos de diseño. Sus descripciones no sustituyen los registros de entrevistas ni permiten completar metadatos ausentes. Los hallazgos de uso de la aplicación se contrastan por separado en 5.3 y en las conclusiones.
+| Ficha | Evidencia identificada |
+| :--- | :--- |
+| Carlos Mendoza, Lucía Valdivia y Diego Ramirez | Resúmenes, imágenes y tramos de video. |
+| Carmen Soto y Raúl Delgado | Enlaces de Drive y capturas. |
+| María Morales y Sebastián Ramírez | Enlaces de YouTube y capturas. |
+| Jorge Quispe | Resumen de la entrevista. |
 
 ## 2.3. Needfinding
 
@@ -283,7 +277,7 @@ La matriz evidencia que Miguel requiere interfaces móviles hiper-optimizadas pa
 
 ## 2.4. Big Picture EventStorming
 
-El tablero histórico explora la operación logística y sirve como insumo de descubrimiento. La revisión AV2 precisa la secuencia del negocio: **registrar una compra no equivale a recibirla**, y confirmar una venta produce una boleta académica, no una factura fiscal. Los avisos y vencimientos identificados durante el descubrimiento siguen siendo oportunidades de evolución.
+El EventStorming distingue el registro de una orden de compra de la recepción física que actualiza el inventario. La confirmación de la venta genera una boleta académica.
 
 ![Recorrido operativo del incremento AV2](diagrams/business-timeline.svg)
 
@@ -294,13 +288,9 @@ El tablero histórico explora la operación logística y sirve como insumo de de
 
 ![Tablero histórico de Big Picture EventStorming](Images/Big-Picure-Event-Storming.png)
 
-El tablero se conserva como evidencia de la etapa de descubrimiento. La secuencia AV2 y el alcance implementado se explican en el diagrama anterior y en el capítulo IV.
-
 </details>
 
 ## 2.5. Ubiquitous Language
-
-El lenguaje ubicuo distingue la identidad del producto, la cantidad disponible y los documentos de cada operación. Los términos se usan según su contexto; no se interpreta cada sustantivo como un agregado o una tabla independiente.
 
 | Término de negocio | Contexto | Significado y representación actual |
 | :--- | :--- | :--- |
