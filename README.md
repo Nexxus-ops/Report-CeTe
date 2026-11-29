@@ -67,17 +67,17 @@ Proyecto
             <td><strong>AV1 (1.2)</strong></td>
             <td>16/09/2026</td>
             <td>- Equipo Nexxus</td>
-            <td>Desarrollo del <strong>Capítulo V</strong>. Despliegue de la Landing Page v1.0.0 (Sprint 1), adición de Student Outcome ABET y consolidación de la primera entrega (AV1).</td>
+            <td>Desarrollo del <strong>Capítulo V</strong>. Despliegue de la Landing Page v1.0.0 (Sprint 1), adición de Student Outcome ABET y entrega de AV1.</td>
         </tr>
         <tr><td><strong>TB1</strong></td><td>—</td><td>Equipo Nexxus</td><td>Frontend Vue con Fake API y evidencia del Sprint 2.</td></tr>
         <tr><td><strong>AV2 (incremento técnico)</strong></td><td>29/10/2026</td><td>—</td><td>API propia, boletas, modelo de datos y backlog con historias técnicas.</td></tr>
         <tr><td><strong>AV2 (actualización del informe)</strong></td><td>10/11/2026</td><td>—</td><td>EventStorming de diseño, evidencias de despliegue y catálogo unificado.</td></tr>
-        <tr><td><strong>AV2 (DDD y continuidad)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación técnica</td><td>Sincronización de C4, EventStorming, clases y contratos con la API refactorizada integrada por el equipo. Despliegue y regresión públicos verificados; respaldo privado restaurado en PostgreSQL aislado.</td></tr>
-        <tr><td><strong>AV2 (colaboración y ABET 5)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación</td><td>Aportes por producto, analíticas de GitHub y evidencias de los cinco integrantes.</td></tr>
-        <tr><td><strong>AV2 (revisión editorial y conclusiones)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación</td><td>Índice, configuración del entorno, conclusiones Lean UX y roadmap.</td></tr>
+        <tr><td><strong>AV2 (DDD y continuidad)</strong></td><td>12/11/2026</td><td>Kevin Salazar</td><td>Sincronización de C4, EventStorming, clases y contratos con la API refactorizada integrada por el equipo. Despliegue y regresión públicos verificados; respaldo privado restaurado en PostgreSQL aislado.</td></tr>
+        <tr><td><strong>AV2 (colaboración y ABET 5)</strong></td><td>12/11/2026</td><td>Kevin Salazar</td><td>Aportes por producto, analíticas de GitHub y evidencias de los cinco integrantes.</td></tr>
+        <tr><td><strong>AV2 (revisión editorial y conclusiones)</strong></td><td>12/11/2026</td><td>Kevin Salazar</td><td>Índice, configuración del entorno, conclusiones Lean UX y roadmap.</td></tr>
         <tr><td><strong>AV2 (entrevistas de validación)</strong></td><td>12/11/2026</td><td>Piero Montes · entrevistas; Kevin Salazar · integración</td><td>Fichas 5 y 6 con capturas, enlaces y evaluación de hallazgos.</td></tr>
-        <tr><td><strong>AV2 (Sprint 3)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación</td><td>Planificación, evidencias de implementación y seis fichas de validación.</td></tr>
-        <tr><td><strong>AV2 (revisión final del informe)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación editorial</td><td>Control de fuentes de descubrimiento y comparación comercial, escenario inválido de recepción, trazabilidad de wireflows con AV2, clases de Identidad, captura del tablero al cierre y enlace de Team corregido. Exportación completa con carátula, índice navegable y verificación visual de páginas.</td></tr>
+        <tr><td><strong>AV2 (Sprint 3)</strong></td><td>12/11/2026</td><td>Kevin Salazar</td><td>Planificación, evidencias de implementación y seis fichas de validación.</td></tr>
+        <tr><td><strong>AV2 (revisión final del informe)</strong></td><td>12/11/2026</td><td>Kevin Salazar</td><td>Control de fuentes de descubrimiento y comparación comercial, escenario inválido de recepción, trazabilidad de wireflows con AV2, clases de Identidad, captura del tablero al cierre y enlace de Team corregido. Exportación completa con carátula, índice navegable y verificación visual de páginas.</td></tr>
         <tr><td><strong>AV2 (About-the-Product)</strong></td><td>13/11/2026</td><td>Kevin Salazar · edición y publicación; Piero Montes · entrevistas</td><td>Video en YouTube con demostración de CeTe y testimonios de ambos segmentos.</td></tr>
         <tr><td><strong>TF (Sprint 4)</strong></td><td>28/11/2026</td><td>Equipo Nexxus</td><td>Filtro de ventas, saldo de recepción, documentación Scalar y pruebas integradas.</td></tr>
         <tr><td><strong>TF (validación)</strong></td><td>29/11/2026</td><td>Darikson Salazar y Piero Montes · entrevistas</td><td>Dos grabaciones de validación, una por segmento.</td></tr>
@@ -96,7 +96,7 @@ Proyecto
 | Liz Anahua | Needfinding y análisis competitivo del capítulo II. Consulta histórica de boletas e integración de metadatos del frontend y acceso por segmento en la landing. | [Report-CeTe · `8a4f7e8`](https://github.com/Nexxus-ops/Report-CeTe/commit/8a4f7e8) · [CeTe-Api · `f1b4799`](https://github.com/Nexxus-ops/CeTe-Api/commit/f1b4799) · [Frontend · `f7449ac`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/f7449ac) · [Landing · `6495243`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/6495243) |
 | Diego Campoblanco | Configuración de Fake API para TB1 y documentación del desarrollo del Sprint 2. Entrevistas de validación a Raúl y Carmen para AV2. Integración de límites de contexto y comprobaciones de compatibilidad DDD. | [FrontEnd-CeTe · `b081cb6`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/b081cb6) · [Report-CeTe · `4ca7ec7`](https://github.com/Nexxus-ops/Report-CeTe/commit/4ca7ec7) · [Entrevistas AV2](05-Chapter-5.md#532-registro-de-entrevistas) · [CeTe-Api · `dc266f9`](https://github.com/Nexxus-ops/CeTe-Api/commit/dc266f9) |
 | Piero Montes | Flujos de usuario y actualización del capítulo IV. Organización del dominio y contratos de Inventario. Entrevistas AV2 de Nicol Loyola y Jaime Ronceros, con resúmenes, videos y capturas. | [Report-CeTe · `867158a`](https://github.com/Nexxus-ops/Report-CeTe/commit/867158a) · [CeTe-Api · `f8f2eb3`](https://github.com/Nexxus-ops/CeTe-Api/commit/f8f2eb3) · [Entrevistas · `ad1c212`](https://github.com/Nexxus-ops/Report-CeTe/commit/ad1c212) |
-| Kevin Salazar | API, integración del frontend y recursos bilingües de la landing para AV2. Separación de Abastecimiento, Identidad e integración externa; consolidación del Sprint 3 y mejora de lectura móvil de boletas. | [CeTe-Api · `8c81227`](https://github.com/Nexxus-ops/CeTe-Api/commit/8c81227) · [FrontEnd-CeTe · `7075e28`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/7075e28) · [Landing · `13326ec`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/13326ec) · [CeTe-Api · `00c1ec3`](https://github.com/Nexxus-ops/CeTe-Api/commit/00c1ec3) · [Frontend · `65889d8`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/65889d8) · [Informe · `120ec46`](https://github.com/Nexxus-ops/Report-CeTe/commit/120ec46) |
+| Kevin Salazar | API, integración del frontend y recursos bilingües de la landing para AV2. Separación de Abastecimiento, Identidad e integración externa; documentación del Sprint 3 y mejora de lectura móvil de boletas. | [CeTe-Api · `8c81227`](https://github.com/Nexxus-ops/CeTe-Api/commit/8c81227) · [FrontEnd-CeTe · `7075e28`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/7075e28) · [Landing · `13326ec`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/13326ec) · [CeTe-Api · `00c1ec3`](https://github.com/Nexxus-ops/CeTe-Api/commit/00c1ec3) · [Frontend · `65889d8`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/65889d8) · [Informe · `120ec46`](https://github.com/Nexxus-ops/Report-CeTe/commit/120ec46) |
 | Darikson Salazar | Diseño C4 y lineamientos UI/UX. Separación de comandos y repositorios de Ventas y Logística; acceso de dueños y operarios desde la landing. | [Report-CeTe · `58fafe9`](https://github.com/Nexxus-ops/Report-CeTe/commit/58fafe9) · [CeTe-Api · `84f14c7`](https://github.com/Nexxus-ops/CeTe-Api/commit/84f14c7) · [Landing · `b5bb09e`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/b5bb09e) |
 
 ## Colaboración por producto
@@ -106,7 +106,7 @@ Proyecto
 | **API** | Piero Montes trabajó en la estructura del backend. Kevin Salazar conectó e integró la API. Diego Campoblanco acompañó la revisión y auditoría del código en las sesiones locales. | [Implementación inicial](https://github.com/Nexxus-ops/CeTe-Api/commit/8c81227) · [Refactorización DDD integrada](https://github.com/Nexxus-ops/CeTe-Api/pull/2) |
 | **Landing** | Liz Anahua diseñó la versión original. Diego Campoblanco colaboró en el contenido de inventario y en las secciones. Kevin Salazar implementó e integró el resto del sitio. | [Secciones originales](https://github.com/Nexxus-ops/nexxus-landing-page/commit/7385c80) · [Acceso por segmento](https://github.com/Nexxus-ops/nexxus-landing-page/pull/3) |
 | **Frontend** | Liz propuso la boleta y definió su flujo. Darikson Salazar trabajó en despacho y ventas y propuso ampliar el modelo de datos para esos flujos. Piero trabajó en la presentación visual. Kevin integró los cambios. Diego acompañó la revisión del incremento y orientó las decisiones con DDD. | [Incremento del frontend](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/7075e28) · [Integración de Liz](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/4) · [Mejora de ventas y boletas](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/5) |
-| **Informe** | Diego revisa y completa secciones y entregó las entrevistas de Raúl y Carmen. Piero entregó las de Nicol y Jaime con sus resúmenes y capturas. Darikson trabaja en Figma y la presentación visual. Liz colabora en los modelos C4 y DDD. Kevin consolida la documentación general. | [Diseño e informe de AV2](04-Chapter-4.md) · [Registro de validación](05-Chapter-5.md#53-validation-interviews) |
+| **Informe** | Diego revisa y completa secciones y entregó las entrevistas de Raúl y Carmen. Piero entregó las de Nicol y Jaime con sus resúmenes y capturas. Darikson trabaja en Figma y la presentación visual. Liz colabora en los modelos C4 y DDD. Kevin integró la documentación. | [Diseño e informe de AV2](04-Chapter-4.md) · [Registro de validación](05-Chapter-5.md#53-validation-interviews) |
 
 ## Analíticas verificadas de colaboración AV2
 
@@ -307,7 +307,7 @@ La tabla conserva cuatro niveles de esquema. Cada capítulo puede desplegarse pa
             - [5.2.2.6. Services Documentation Evidence for Sprint Review](05-Chapter-5.md#5226-services-documentation-evidence-for-sprint-review)
             - [5.2.2.7. Software Deployment Evidence for Sprint Review](05-Chapter-5.md#5227-software-deployment-evidence-for-sprint-review)
             - [5.2.2.8. Team Collaboration Insights during Sprint](05-Chapter-5.md#5228-team-collaboration-insights-during-sprint)
-        - [5.2.3. Sprint 3 / consolidación AV2](05-Chapter-5.md#523-sprint-3--consolidación-av2)
+        - [5.2.3. Sprint 3](05-Chapter-5.md#523-sprint-3)
             - [5.2.3.1. Sprint Planning 3](05-Chapter-5.md#5231-sprint-planning-3)
             - [5.2.3.2. Aspect Leaders and Collaborators](05-Chapter-5.md#5232-aspect-leaders-and-collaborators)
             - [5.2.3.3. Sprint Backlog 3](05-Chapter-5.md#5233-sprint-backlog-3)
@@ -372,7 +372,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Anahua Ancachi, Liz Maribel**<br>AV1: Fomentó el consenso del equipo durante la ideación del diseño, guiando a sus compañeros a comprender las necesidades del usuario y promoviendo la toma de decisiones compartida.<br> TB1: Facilitó la organización operativa del equipo al definir los líderes de cada aspecto, asegurando que todos comprendieran su rol y fomentando un sentido de responsabilidad compartida. <br>**AV2:** Aportó el flujo de boleta y los modelos C4/DDD descritos por el equipo. Su consulta histórica de boletas quedó versionada en la API y su integración del frontend preservó los metadatos durante la navegación. Estos aportes conectan diseño y revisión del producto. [API `f1b4799`](https://github.com/Nexxus-ops/CeTe-Api/commit/f1b4799) · [Frontend PR #4](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/4).<br><br>**Campoblanco Guzman, Diego Roberto**<br>AV1: Facilitó el diálogo activo y la resolución de dudas durante las sesiones de EventStorming, asegurando que todas las perspectivas del equipo fueran escuchadas y debatidas antes de definir el modelo.<br>TB1: Asumió el liderazgo durante el desarrollo interactivo en Vue.js, facilitando la toma de decisiones técnicas conjuntas y moderando el Sprint Planning 2 para alinear la visión del equipo.<br>**AV2:** Coordinó la revisión DDD informada por el equipo y la integración de límites de contexto y compatibilidad. Entregó las dos entrevistas nuevas de Raúl y Carmen para incorporar la perspectiva de dueños y administradores. [API `dc266f9`](https://github.com/Nexxus-ops/CeTe-Api/commit/dc266f9) · [Entrevistas](05-Chapter-5.md#532-registro-de-entrevistas).<br><br>**Montes Chang, Piero Francisco**<br>AV1: Impulsó la participación equitativa del equipo durante la etapa de investigación, motivando a cada integrante a involucrarse en las entrevistas y guiando la comunicación efectiva con los stakeholders.<br>TB1: Promovió una cultura de calidad dentro del equipo al estructurar y validar las evidencias de desarrollo y ejecución, garantizando que el esfuerzo de todos los miembros fuera documentado de manera transparente.<br>**AV2:** Aportó la organización del dominio y los contratos de Inventario que colaboran con Abastecimiento y Ventas. Su trabajo delimita responsabilidades técnicas y ofrece un contrato compartido para integrar los flujos. Además, entregó las entrevistas de Nicol y Jaime con fichas y capturas. [Entrevistas `ad1c212`](https://github.com/Nexxus-ops/Report-CeTe/commit/ad1c212). [API `5c38d2b`](https://github.com/Nexxus-ops/CeTe-Api/commit/5c38d2b) · [API `f8f2eb3`](https://github.com/Nexxus-ops/CeTe-Api/commit/f8f2eb3).<br><br>**Salazar Marquina, Kevin Junior**<br>AV1: Orientó las discusiones grupales hacia la alineación estratégica del modelo de negocio, asumiendo un rol de mediador para integrar las diferentes ideas y lograr un enfoque unificado.<br>TB1: Lideró la estrategia de integración técnica del Front-End, guiando a sus compañeros en la resolución de correcciones arquitectónicas y coordinando el despliegue final para asegurar un entregable funcional.<br>**AV2:** Centralizó la integración técnica y documental de los aportes. Separó Abastecimiento e Identidad, consolidó el Sprint 3 y publicó las mejoras de Ventas y boletas,. [API `00c1ec3`](https://github.com/Nexxus-ops/CeTe-Api/commit/00c1ec3) · [Informe PR #24](https://github.com/Nexxus-ops/Report-CeTe/pull/24) · [Frontend PR #5](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/5).<br><br>**Salazar Quiche, Darikson Bill**<br>AV1: Asumió un rol formativo al instruir pacientemente a sus compañeros en las prácticas de control de versiones, fortaleciendo la confianza del grupo y el aprendizaje colaborativo.<br>TB1: Impulsó la reflexión crítica del grupo al analizar las dinámicas de colaboración, liderando la sesión de retroalimentación para unificar los aprendizajes en las conclusiones del Sprint.<br>**AV2:** Aportó los flujos de Ventas y Logística y la propuesta de ampliar el modelo de datos, según el reparto informado. Los comandos y repositorios de ambos contextos y los accesos por segmento de la landing tienen cambios versionados a su nombre. [API `bc369f5`](https://github.com/Nexxus-ops/CeTe-Api/commit/bc369f5) · [API `84f14c7`](https://github.com/Nexxus-ops/CeTe-Api/commit/84f14c7) · [Landing `b5bb09e`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/b5bb09e). | AV1: El equipo demostró un liderazgo distribuido eficaz, donde cada integrante asumió la responsabilidad de áreas clave según sus fortalezas. Esto agilizó significativamente la toma de decisiones, reduciendo cuellos de botella en la fase de planeación y diseño.<br><br>TB1: El equipo consolidó un liderazgo técnico y organizativo distribuido. La sinergia lograda permitió superar los desafíos de implementar una arquitectura Front-End compleja, demostrando que la delegación basada en la confianza y la revisión cruzada agiliza la toma de decisiones<br><br>**AV2:** La distribución de responsabilidades entre dominio, flujos comerciales, experiencia de usuario e integración permitió publicar una API modular con cinco contextos y conservar sus contratos HTTP. Los commits y PR distinguen el aporte original, la integración y la revisión informada. El resultado acredita coordinación técnica dentro de Nexxus; todavía debe complementarse con los testimonios individuales y el acta completa. No se adjunta evidencia de coordinación de ingeniería con otros equipos de proyecto o profesionales de otras áreas, por lo que ese alcance de la rúbrica no se declara demostrado. |
+| **Trabaja en equipo para proporcionar liderazgo en forma conjunta** | **Anahua Ancachi, Liz Maribel**<br>AV1: Fomentó el consenso del equipo durante la ideación del diseño, guiando a sus compañeros a comprender las necesidades del usuario y promoviendo la toma de decisiones compartida.<br> TB1: Facilitó la organización operativa del equipo al definir los líderes de cada aspecto, asegurando que todos comprendieran su rol y fomentando un sentido de responsabilidad compartida. <br>**AV2:** Aportó el flujo de boleta y los modelos C4/DDD descritos por el equipo. Su consulta histórica de boletas quedó versionada en la API y su integración del frontend preservó los metadatos durante la navegación. Estos aportes conectan diseño y revisión del producto. [API `f1b4799`](https://github.com/Nexxus-ops/CeTe-Api/commit/f1b4799) · [Frontend PR #4](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/4).<br><br>**Campoblanco Guzman, Diego Roberto**<br>AV1: Facilitó el diálogo activo y la resolución de dudas durante las sesiones de EventStorming, asegurando que todas las perspectivas del equipo fueran escuchadas y debatidas antes de definir el modelo.<br>TB1: Asumió el liderazgo durante el desarrollo interactivo en Vue.js, facilitando la toma de decisiones técnicas conjuntas y moderando el Sprint Planning 2 para alinear la visión del equipo.<br>**AV2:** Coordinó la revisión DDD informada por el equipo y la integración de límites de contexto y compatibilidad. Entregó las dos entrevistas nuevas de Raúl y Carmen para incorporar la perspectiva de dueños y administradores. [API `dc266f9`](https://github.com/Nexxus-ops/CeTe-Api/commit/dc266f9) · [Entrevistas](05-Chapter-5.md#532-registro-de-entrevistas).<br><br>**Montes Chang, Piero Francisco**<br>AV1: Impulsó la participación equitativa del equipo durante la etapa de investigación, motivando a cada integrante a involucrarse en las entrevistas y guiando la comunicación efectiva con los stakeholders.<br>TB1: Promovió una cultura de calidad dentro del equipo al estructurar y validar las evidencias de desarrollo y ejecución, garantizando que el esfuerzo de todos los miembros fuera documentado de manera transparente.<br>**AV2:** Aportó la organización del dominio y los contratos de Inventario que colaboran con Abastecimiento y Ventas. Su trabajo delimita responsabilidades técnicas y ofrece un contrato compartido para integrar los flujos. Además, entregó las entrevistas de Nicol y Jaime con fichas y capturas. [Entrevistas `ad1c212`](https://github.com/Nexxus-ops/Report-CeTe/commit/ad1c212). [API `5c38d2b`](https://github.com/Nexxus-ops/CeTe-Api/commit/5c38d2b) · [API `f8f2eb3`](https://github.com/Nexxus-ops/CeTe-Api/commit/f8f2eb3).<br><br>**Salazar Marquina, Kevin Junior**<br>AV1: Orientó las discusiones grupales hacia la alineación estratégica del modelo de negocio, asumiendo un rol de mediador para integrar las diferentes ideas y lograr un enfoque unificado.<br>TB1: Lideró la estrategia de integración técnica del Front-End, guiando a sus compañeros en la resolución de correcciones arquitectónicas y coordinando el despliegue final para asegurar un entregable funcional.<br>**AV2:** Centralizó la integración técnica y documental de los aportes. Separó Abastecimiento e Identidad, documentó el Sprint 3 y publicó las mejoras de Ventas y boletas,. [API `00c1ec3`](https://github.com/Nexxus-ops/CeTe-Api/commit/00c1ec3) · [Informe PR #24](https://github.com/Nexxus-ops/Report-CeTe/pull/24) · [Frontend PR #5](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/5).<br><br>**Salazar Quiche, Darikson Bill**<br>AV1: Asumió un rol formativo al instruir pacientemente a sus compañeros en las prácticas de control de versiones, fortaleciendo la confianza del grupo y el aprendizaje colaborativo.<br>TB1: Impulsó la reflexión crítica del grupo al analizar las dinámicas de colaboración, liderando la sesión de retroalimentación para unificar los aprendizajes en las conclusiones del Sprint.<br>**AV2:** Aportó los flujos de Ventas y Logística y la propuesta de ampliar el modelo de datos, según el reparto informado. Los comandos y repositorios de ambos contextos y los accesos por segmento de la landing tienen cambios versionados a su nombre. [API `bc369f5`](https://github.com/Nexxus-ops/CeTe-Api/commit/bc369f5) · [API `84f14c7`](https://github.com/Nexxus-ops/CeTe-Api/commit/84f14c7) · [Landing `b5bb09e`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/b5bb09e). | AV1: El equipo demostró un liderazgo distribuido eficaz, donde cada integrante asumió la responsabilidad de áreas clave según sus fortalezas. Esto agilizó significativamente la toma de decisiones, reduciendo cuellos de botella en la fase de planeación y diseño.<br><br>TB1: El equipo consolidó un liderazgo técnico y organizativo distribuido. La sinergia lograda permitió superar los desafíos de implementar una arquitectura Front-End compleja, demostrando que la delegación basada en la confianza y la revisión cruzada agiliza la toma de decisiones<br><br>**AV2:** La distribución de responsabilidades entre dominio, flujos comerciales, experiencia de usuario e integración permitió publicar una API modular con cinco contextos y conservar sus contratos HTTP. Los commits y PR distinguen el aporte original, la integración y la revisión informada. El resultado acredita coordinación técnica dentro de Nexxus; todavía debe complementarse con los testimonios individuales y el acta completa. No se adjunta evidencia de coordinación de ingeniería con otros equipos de proyecto o profesionales de otras áreas, por lo que ese alcance de la rúbrica no se declara demostrado. |
 | **Crea un entorno colaborativo e inclusivo, establece metas, planifica tareas y cumple objetivos.** | **Anahua Ancachi, Liz Maribel**<br>AV1: Promovió la inclusión al asegurar que cada miembro tuviera voz en la delegación de responsabilidades, adaptando empáticamente las cargas de trabajo según las fortalezas individuales de cada integrante.<br>TB1: Planificó el Sprint Backlog 2 adaptando equitativamente las tareas a las fortalezas y disponibilidad de sus compañeros, garantizando un flujo de trabajo balanceado y libre de sobrecargas.<br>**AV2:** El flujo de boleta que aportó y sus observaciones de UI/UX se incorporaron a la priorización de mejoras de lectura y acceso. Su integración conservó los cambios originales de Kevin en frontend y Darikson en landing, en lugar de reemplazar sus registros. [Frontend PR #4](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/4) · [Landing PR #3](https://github.com/Nexxus-ops/nexxus-landing-page/pull/3).<br><br>**Campoblanco Guzman, Diego Roberto**<br>AV1: Dinamizó las reuniones de planificación para establecer metas conjuntas, fomentando un ambiente de respeto donde las sugerencias y preocupaciones de todos fueron valoradas para organizar el flujo de trabajo.<br>TB1: Estructuró las metas del Sprint 2 de manera empática, asegurándose de que los objetivos de desarrollo Front-End fueran realistas y escuchando las inquietudes del equipo durante la planificación.<br>**AV2:** Conectó la revisión técnica con la validación de usuarios al entregar grabaciones, capturas y resúmenes de dos entrevistas. La siguiente ronda con Piero sigue en curso; el registro mantiene explícita la cobertura pendiente por segmento. [Registro de entrevistas](05-Chapter-5.md#532-registro-de-entrevistas).<br><br>**Montes Chang, Piero Francisco**<br>AV1: Facilitó la coordinación grupal estableciendo acuerdos de comunicación claros, asegurando que todos estuvieran alineados, motivados y comprometidos con los objetivos del primer Sprint.<br>TB1: Contribuyó a la cohesión del grupo al consolidar las pruebas de ejecución de manera inclusiva, validando y celebrando el código aportado por cada integrante del equipo.<br>**AV2:** Contribuyó a que otros contextos utilicen las reglas de Inventario mediante un contrato explícito. El incremento integrado se contrastó con pruebas de stock y recepción parcial. Comparte con Diego la coordinación de la ronda de entrevistas; sus nuevas fichas todavía no se han recibido. [Contrato de Inventario](https://github.com/Nexxus-ops/CeTe-Api/commit/f8f2eb3) · [Ejecución](05-Chapter-5.md#5235-execution-evidence-for-sprint-review).<br><br>**Salazar Marquina, Kevin Junior**<br>AV1: Fomentó una cultura de retroalimentación (feedback) constructiva durante la revisión de avances, creando un espacio seguro para debatir correcciones sin fricciones y celebrar los aportes de cada compañero.<br>TB1: Fomentó un entorno de apoyo mutuo al asistir a sus compañeros durante la programación y la configuración del despliegue, asegurando que nadie se quedara atrás ante bloqueos técnicos.<br>**AV2:** Tradujo el feedback del docente y las observaciones de UI/UX en tareas, integraciones y comprobaciones. El backlog diferencia estimación, estado técnico y aceptación; las pruebas verificaron venta, boleta, recepción y permisos, y la última mejora mantuvo la lectura móvil y la impresión. [Sprint Backlog 3](05-Chapter-5.md#5233-sprint-backlog-3) · [Frontend `65889d8`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/65889d8).<br><br>**Salazar Quiche, Darikson Bill**<br>AV1: Estructuró los objetivos técnicos priorizando el apoyo mutuo, promoviendo sesiones de trabajo colaborativo para asegurar que se cumplieran los plazos establecidos sin sobrecargar a ningún miembro del equipo.<br>TB1: Impulsó la reflexión crítica del grupo al analizar las dinámicas de colaboración, liderando la sesión de retroalimentación para unificar los aprendizajes en las conclusiones del Sprint.<br>**AV2:** Atendió el reparto de Ventas y Despachos y la necesidad de separar el acceso de los segmentos desde la landing. Su cambio de CTA fue integrado por Liz y publicado por Kevin, conservando la autoría del aporte original. [Cambio original](https://github.com/Nexxus-ops/nexxus-landing-page/commit/b5bb09e) · [Integración](https://github.com/Nexxus-ops/nexxus-landing-page/pull/3). | AV1: La aplicación de metodologías ágiles y la comunicación constante permitieron crear un entorno de trabajo altamente transparente e inclusivo. El equipo logró establecer metas conjuntas, planificar entregas realistas y apoyarse mutuamente para cumplir los objetivos del proyecto, demostrando madurez y cohesión.<br>TB1: El equipo consolidó un liderazgo técnico y organizativo distribuido. La sinergia lograda permitió superar los desafíos de implementar una arquitectura Front-End compleja, demostrando que la delegación basada en la confianza y la revisión cruzada agiliza la toma de decisiones<br><br>**AV2:** El equipo convirtió observaciones del docente y aportes de diseño en cambios concretos: boleta histórica, acceso por segmento, recursos bilingües, contratos DDD y lectura móvil. El tablero mantiene los pendientes de validación y comunicación, en vez de cerrar todas las historias por tener código publicado. La publicación centralizada facilitó la integración, pero hace necesario conservar también los diseños, revisiones y testimonios de quienes aportaron fuera de Git. Los recuentos no acreditan por sí solos participación equitativa ni horas trabajadas. |
 
 </div>
@@ -748,8 +748,6 @@ Para recolectar información cualitativa y descubrir competidores reales, hemos 
 | **Nombres y Apellidos** | Jorge Quispe |
 | **ID** | E-S2-03 |
 | **Edad / Distrito** | 31 años / Ate Vitarte |
-| **Enlace del video** | Sin enlace verificado. |
-| **Evidencia fotográfica** | Sin captura verificada. |
 | **Resumen descriptivo** | Jorge es encargado de despachos en un consorcio de alimentos. Tiene habilidades tecnológicas moderadas y prefiere herramientas simples. Su dolor principal radica en el registro de mermas y devoluciones: el trámite en papel es tan tedioso que a veces no lo anota, generando el descuadre. Desea un sistema que con dos toques le permita registrar una merma. |
 
 ### 2.2.3. Análisis de entrevistas
@@ -761,14 +759,14 @@ El análisis cualitativo reúne ocho fichas de entrevistas de descubrimiento.
 | Dueños y administradores | Registros en cuadernos y Excel, preocupación por diferencias de inventario y necesidad de supervisar el negocio. | Priorizar indicadores comprensibles y trazabilidad de compras, ventas y existencias. | La expectativa no demuestra adopción, ahorro ni rentabilidad obtenida con CeTe. |
 | Personal operativo | Transcripción manual, conciliación de cantidades, identificación de productos y dificultad para registrar movimientos en momentos de alta demanda. | Hacer visibles búsqueda, cantidades, motivos y confirmación del resultado; distinguir orden de compra de recepción. | Escaneo, variantes y merma como flujo propio continúan siendo oportunidades, no capacidades completadas. |
 
-**Control de las fuentes de descubrimiento.**
+**Evidencias de las entrevistas de descubrimiento**
 
-| Ficha | Evidencia identificada | Aspecto que requiere confirmación |
-| :--- | :--- | :--- |
-| Carlos Mendoza, Lucía Valdivia y Diego Ramirez | Resúmenes, imágenes y tramos de video consignados en la entrega histórica. | No hay URL individual o consolidada identificable en estas fichas. Los tramos no sustituyen el enlace. |
-| Carmen Soto y Raúl Delgado | Enlaces de Drive y capturas registradas. | Confirmar permisos de acceso al consolidar los videos. |
-| María Morales y Sebastián Ramírez | Enlaces individuales de YouTube y capturas registradas. | Mantener la asociación de cada enlace con su entrevistado y distinguir descubrimiento de validación. |
-| Jorge Quispe | Resumen histórico conservado. | Enlace y fotografía sin contrastar. No se contabiliza como sesión audiovisual verificada. |
+| Ficha | Evidencia identificada |
+| :--- | :--- |
+| Carlos Mendoza, Lucía Valdivia y Diego Ramirez | Resúmenes, imágenes y tramos de video. |
+| Carmen Soto y Raúl Delgado | Enlaces de Drive y capturas. |
+| María Morales y Sebastián Ramírez | Enlaces de YouTube y capturas. |
+| Jorge Quispe | Resumen de la entrevista. |
 
 ## 2.3. Needfinding
 
@@ -1725,7 +1723,7 @@ Las fuentes se fijan al commit desplegado `4df092e49cef5033476add1c7b2caf410d35e
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-[Configuración](#51-software-configuration-management) · [Sprint 1](#521-sprint-1) · [Sprint 2](#522-sprint-2) · [Sprint 3 / AV2](#523-sprint-3--consolidación-av2) · [Sprint 4](#524-sprint-4) · [Validación](#53-validation-interviews)
+[Configuración](#51-software-configuration-management) · [Sprint 1](#521-sprint-1) · [Sprint 2](#522-sprint-2) · [Sprint 3](#523-sprint-3) · [Sprint 4](#524-sprint-4) · [Validación](#53-validation-interviews)
 
 ## 5.1. Software Configuration Management
 
@@ -1742,7 +1740,7 @@ A continuación se listan los productos de software utilizados por el equipo, or
 *Descripción:* La gestión del proyecto permite organizar las actividades necesarias para alcanzar los objetivos del Sprint, asignar responsables, dar seguimiento al avance y mantener la comunicación entre los integrantes del equipo.
 
 **Trello y GitHub Projects:**
-Los sprints históricos conservan sus capturas de Trello. El seguimiento actual de Sprint 3 se consulta en el [tablero público de Nexxus](https://github.com/orgs/Nexxus-ops/projects/1/views/1), creado el 12/11/2026 para consolidar tareas, estados y evidencias. La imagen de Jira siguiente pertenece al registro inicial de herramientas y no acredita que Sprint 3 se haya gestionado allí.
+Los sprints históricos conservan sus capturas de Trello. El seguimiento actual de Sprint 3 se consulta en el [tablero público de Nexxus](https://github.com/orgs/Nexxus-ops/projects/1/views/1), creado el 12/11/2026 para registrar tareas, estados y evidencias. La imagen de Jira siguiente pertenece al registro inicial de herramientas y no acredita que Sprint 3 se haya gestionado allí.
 <p align="center">
   <img src="Images/Jira.png" alt="Jira" title="Jira" width="250">
 </p>
@@ -1903,21 +1901,19 @@ Para desarrollo, Docker Compose inicia la API y PostgreSQL. La [vista de desplie
 
 ### 5.2.1. Sprint 1
 
-Durante el Sprint 1, el equipo de Nexxus se concentró en la implementación y despliegue de la primera versión funcional y responsive de la Landing Page de CeTe, diseñada para captar a nuestro público objetivo (Dueños de MYPEs y Operarios).
-
 #### 5.2.1.1. Sprint Planning 1
+
+El equipo planificó el diseño, desarrollo y publicación de la primera landing de CeTe.
 
 | Sprint # | Sprint 1 |
 | :--- | :--- |
-| **Sprint Planning Background** | |
-| Date | 08/09/2026 |
+| **Sprint Planning Background** | Primera versión de la landing de CeTe para dueños de MYPEs y operarios. |
+| Date | 2026-09-08 |
 | Time | 8:00 PM |
 | Location | Google Meet (reunión virtual) |
 | Prepared By | Salazar Marquina, Kevin Junior |
-| Attendees | Anahua Ancachi, Liz Maribel<br>Campoblanco Guzman, Diego Roberto<br>Montes Chang, Piero Francisco<br>Salazar Marquina, Kevin Junior<br>Salazar Quiche, Darikson Bill |
-| **Sprint 1 Review Summary** | Durante este primer ciclo el equipo consolidó los artefactos de UX definidos en los capítulos anteriores y los tradujo en una implementación web funcional. Se desarrolló y desplegó la primera versión de la Landing Page de CeTe. Todo el ciclo de vida del desarrollo, desde la asignación de tareas hasta su paso a "Done", fue monitoreado y gestionado mediante nuestro tablero Kanban en Trello, garantizando transparencia en el avance. |
-| **Sprint 1 Retrospective Summary** | El equipo evaluó positivamente la distribución del trabajo mediante la convención de ramas feature/* de GitFlow, reduciendo colisiones de código. El uso de Trello facilitó la visualización de los cuellos de botella en la fase de revisión de los Pull Requests. Como oportunidad de mejora, se debe afinar la estimación de las tareas de internacionalización (i18n) en la herramienta para el próximo ciclo. |
-| **Sprint Goal & User Stories** | |
+| Attendees (to planning meeting) | Anahua Ancachi, Liz Maribel<br>Campoblanco Guzman, Diego Roberto<br>Montes Chang, Piero Francisco<br>Salazar Marquina, Kevin Junior<br>Salazar Quiche, Darikson Bill |
+| **Sprint Goal & User Stories** | Propuesta de valor, funcionalidades, planes, navegación responsive y publicación. |
 | **Sprint 1 Goal** | *Our focus is on* publicar la primera versión funcional y responsive de la Landing Page de CeTe.<br>*We believe it delivers* a las MYPES una comprensión rápida de nuestra solución B2B.<br>*This will be confirmed when* el sitio sea accesible desde cualquier dispositivo, mostrando claramente la propuesta y los planes de suscripción. |
 | **Sprint 1 Velocity** | 24 |
 | **Sum of Story Points** | 24 |
@@ -2005,7 +2001,7 @@ Se validó el comportamiento responsive, el menú móvil y las secciones de la L
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 1, la Landing Page es un sitio estático informativo. La integración con los servicios RESTful internos (endpoints de autenticación, inventario y despacho documentados mediante Swagger/OpenAPI) se incorporará en los siguientes Sprints desde la Web Application en Vue.js.
+El alcance del Sprint 1 fue una landing estática en HTML, CSS y JavaScript.
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
@@ -2029,17 +2025,19 @@ El equipo gestionó el desarrollo utilizando repositorios de GitHub. Se aplicaro
 
 #### 5.2.2.1. Sprint Planning 2
 
+El equipo planificó el primer recorrido de la aplicación web con datos de prueba.
+
 | Sprint # | Sprint 2 |
 | :--- | :--- |
-| **Sprint Planning Background** | |
-| Date | 06/10/2026 |
+| **Sprint Planning Background** | Primera versión de la aplicación web Vue con persistencia simulada. |
+| Date | 2026-10-06 |
 | Time | 8:00 PM |
 | Location | Google Meet (reunión virtual) |
 | Prepared By | Campoblanco Guzman, Diego Roberto |
-| Attendees | Anahua Ancachi, Liz Maribel <br> Campoblanco Guzman, Diego Roberto <br> Montes Chang, Piero Francisco <br> Salazar Marquina, Kevin Junior <br> Salazar Quiche, Darikson Bill |
-| **Sprint 2 Review Summary** | Durante este segundo ciclo, el equipo materializó la arquitectura basada en Domain-Driven Design (DDD) construyendo la Web Application (Frontend) interactiva utilizando Vue.js 3, Vite, y PrimeVue. Se implementaron los Bounded Contexts core de la plataforma: IAM, Inventario, Ventas y Logística, integrados con un servidor de desarrollo mockeado (JSON-Server) para simular la persistencia de datos relacionales y las respuestas de la API. |
-| **Sprint 2 Retrospective Summary** | El equipo evaluó positivamente el uso de Pinia para la gestión del estado y la implementación de la Arquitectura Hexagonal en el frontend, lo cual permitió separar claramente la capa de dominio, infraestructura (API calls) y presentación (vistas/componentes). Como oportunidad de mejora, se debe planificar la sustitución progresiva del Mock Backend (`db.json`) por la integración oficial con el RESTful API en C# (ASP.NET Core) en el siguiente ciclo. |
-| **Sprint Goal & User Stories** | |
+| Attendees (to planning meeting) | Anahua Ancachi, Liz Maribel <br> Campoblanco Guzman, Diego Roberto <br> Montes Chang, Piero Francisco <br> Salazar Marquina, Kevin Junior <br> Salazar Quiche, Darikson Bill |
+| **Sprint 1 Review Summary** | El equipo desarrolló y publicó una landing adaptable con la propuesta de CeTe y los planes. Trello registró el avance de las tareas. |
+| **Sprint 1 Retrospective Summary** | Las ramas de trabajo y las revisiones cruzadas facilitaron la integración. El equipo identificó que debía afinar la estimación de las tareas de internacionalización. |
+| **Sprint Goal & User Stories** | Autenticación, inventario, ventas, despachos e internacionalización de la aplicación web. |
 | Sprint 2 Goal | **Our focus is on** publicar la primera versión funcional de la Single Page Application (SPA) para la gestión logística. <br><br> **We believe it delivers** a los operarios de almacén y dueños de MYPEs una interfaz de "cero fricción" para registrar inventarios, procesar ventas y programar rutas. <br><br> **This will be confirmed when** el sistema permita navegar fluidamente entre módulos mediante el Vue Router, proteger rutas con el `authentication.guard.js`, y soportar la internacionalización (ES/EN) de forma reactiva. |
 | Sprint 2 Velocity | 24 |
 | Sum of Story Points | 24 |
@@ -2058,7 +2056,6 @@ El equipo gestionó el desarrollo utilizando repositorios de GitHub. Se aplicaro
 
 **Esfuerzo estimado del Sprint 2:** 25 h distribuidas en siete tareas. Tres tareas se estimaron por debajo de 4 h.
 
-
 | Story ID | Work Item / Task Title | Description | Est. (h) | Assigned To | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **US02** | Implementación de vistas de Autenticación y Guardias (IAM) | Desarrollo de `sign-in-form.vue`, `sign-up-form.vue` y protección de rutas con `authentication.guard.js` y persistencia en LocalStorage usando `iam.store.js`. | 4 | Anahua, Liz | Realizado/Revisado/Hecho |
@@ -2068,7 +2065,6 @@ El equipo gestionó el desarrollo utilizando repositorios de GitHub. Se aplicaro
 | **US19 / US21** | Desarrollo del Módulo de Rutas y Despacho | Construcción de `dispatch-form.vue` para generar nuevos manifiestos asociando ventas completadas, y `dispatch-list.vue` para actualizar el monitoreo de las rutas. | 4 | Campoblanco, Diego | Realizado/Revisado/Hecho |
 | **US33** | Configuración de Internacionalización (i18n) | Implementación de `vue-i18n` cargando diccionarios dinámicos (`es.json` y `en.json`) y el componente `language-switcher.vue` para la barra superior. | 2 | Montes, Piero | Realizado/Revisado/Hecho |
 | **TS** | Configuración del Mock Backend (JSON-Server) | Creación de base de datos simulada (`db.json`) y rutas RESTful personalizadas (`routes.json`) en el puerto 5222 para proveer datos a la SPA sin depender del servidor C#. | 2 | Anahua, Liz | Realizado/Revisado/Hecho |
-
 
 <p align="center">
   <img src="Images/Trello-Backlog-2.png" width="800" alt="Evidencia-Sprint-Backlog-2-Trello">
@@ -2104,7 +2100,6 @@ Esta sección expone la evidencia técnica del progreso alcanzado. El Frontend d
 <p align="center">
   <img src="Images/Codigo-Sprint-23.png" alt="Evidencia de Código" title="Development Evidence" width="700">
 </p>
-
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
@@ -2172,7 +2167,7 @@ Se validó el comportamiento del Frontend de la aplicacion que respondiera adecu
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 2, la implementación de la Single Page Application (SPA) requirió el diseño de una capa de infraestructura robusta para el consumo de servicios web. Dado que el RESTful API oficial en ASP.NET Core se encuentra en fase de desarrollo, el equipo implementó un Fake API y construyó los Gateways de Infraestructura en el frontend siguiendo los principios de la Arquitectura Hexagonal. Esta separación asegura que el frontend esté listo para conectarse al backend real en los próximos sprints sin necesidad de refactorizar la lógica de negocio.
+El frontend consumió una Fake API con JSON Server. El repositorio del Sprint 2 registra el [conjunto de datos](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/b081cb67ae6dda0977d59a2e9a33ee47fbc2a6a3/server/db.json) y el [mapeo de rutas](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/b081cb67ae6dda0977d59a2e9a33ee47fbc2a6a3/server/routes.json).
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -2192,29 +2187,25 @@ El equipo gestionó el desarrollo utilizando repositorios de GitHub. Se aplicaro
 
 <div style="page-break-after: always"></div>
 
-### 5.2.3. Sprint 3 / consolidación AV2
-
-[Presentación técnica de AV2](AV2/CeTe-AV2-revision-tecnica.pptx).
+### 5.2.3. Sprint 3
 
 #### 5.2.3.1. Sprint Planning 3
 
-| Sprint # | Sprint 3 · AV2 |
+Planificación de la integración entre la aplicación web, la API y PostgreSQL.
+
+| Sprint # | Sprint 3 |
 | :--- | :--- |
-| **Sprint Planning Background** | **Registro retrospectivo de planificación y cierre** |
-| Fecha de reunión registrada | Martes **03/11/2026**, fecha confirmada por el equipo. |
-| Horario y lugar de la sesión | No registrados. La coordinación del incremento combinó sesiones presenciales, mensajería y revisión de los repositorios. |
-| Preparado por | Salazar Marquina, Kevin Junior · 12/11/2026. |
+| **Sprint Planning Background** | Integración con la API propia a partir de la aplicación Vue del Sprint 2. |
+| Date | 2026-11-03 |
+| Prepared By | Salazar Marquina, Kevin Junior |
 | Equipo participante en el incremento | Liz Anahua, Diego Campoblanco, Piero Montes, Kevin Salazar y Darikson Salazar. |
 | Calendario de referencia estimado | **16/10/2026–12/11/2026** · cuatro semanas. |
 | **Sprint 2 Review Summary** | El registro TB1 muestra el frontend con Fake API. La revisión identificó mejoras de estimación, internacionalización y footer, historias técnicas, modelo de datos, boleta, evidencias de ejecución y participación. |
-| **Sprint 2 Retrospective Summary** | El incremento siguiente debía conectar los flujos con persistencia real, contrastar DDD con el código y hacer trazables las tareas y pruebas. Esta síntesis se basa en el feedback y los artefactos conservados. |
+| **Sprint 2 Retrospective Summary** | La separación entre dominio, infraestructura y presentación facilitó el desarrollo. El siguiente paso fue sustituir el servidor simulado por la API en ASP.NET Core. |
+| **Sprint Goal & User Stories** | Inventario, abastecimiento, ventas, boletas, despachos y acceso por roles. |
 | Sprint 3 Goal | **Our focus is on** permitir registrar abastecimiento, vender con stock consistente y consultar una boleta histórica desde una aplicación integrada y una landing bilingüe. **We believe it delivers** trazabilidad operativa para el dueño y el operario. **This will be confirmed when** los flujos conservan datos, protegen stock y acceso por empresa y las fichas de validación permiten identificar dificultades y siguientes mejoras. |
-| Sprint Review 3 · resultado | API modular y PostgreSQL integrados; compras y recepción parcial separadas; venta atómica, boleta histórica y despachos verificados; landing por segmento e idiomas. Se consolidan seis fichas de validación acumuladas y el análisis de sus hallazgos. |
-| Sprint Retrospective 3 · síntesis | Separar responsabilidades por dominio facilitó la integración del recorrido. El equipo priorizó mejorar la navegación y la confirmación de recepciones. |
-| Revisión y retrospectiva · duración de referencia | **60 minutos de revisión y 30 minutos de retrospectiva**, como estimación orientativa para dimensionar el cierre. No identifican la hora ni la duración real de la reunión del 03/11. |
-| Sprint 3 Velocity | Sin medición. |
 | Sum of Story Points | **60 SP de alcance de referencia** en US10, US11, US14, US19–22, US28–29, US34–36 y US39–42. Las historias parciales conservan sus límites en el Product Backlog y las TS no se suman dos veces. |
-| Capacidad estimada | **94 horas-persona**, en tareas de 4 a 8 h. Promedio estimado de 18,8 h por integrante durante el ciclo. |
+| Esfuerzo estimado inicial | **94 horas-persona** en tareas de 4 a 8 h. |
 
 **Definition of Done.** Integrar el cambio, comprobar el criterio de la tarea y enlazar la evidencia.
 
@@ -2236,7 +2227,7 @@ Piero estructura los contextos y las reglas de inventario; Kevin integra abastec
 
 El [tablero del Sprint 3](https://github.com/orgs/Nexxus-ops/projects/1/views/1) reúne las tareas de ingeniería, validación y comunicación del corte del **12/11/2026**.
 
-![Tablero del Sprint 3 al cierre documental: 13 Done, 2 To Review y 1 In Process](AV2/evidence/sprint3-board-close.jpg)
+![Tablero histórico del Sprint 3 al 12/11/2026](AV2/evidence/sprint3-board-close.jpg)
 
 | US / TS y título | Task ID | Task Title | Task Description / resultado al corte | Estimation (h) | Assigned To | Status |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -2250,16 +2241,15 @@ El [tablero del Sprint 3](https://github.com/orgs/Nexxus-ops/projects/1/views/1)
 | US29 · Restricción por roles; TS33 | T3-08 | Datos: esquema y aislamiento de empresa | Contrastar las 35 tablas, 182 columnas y 67 claves foráneas con diccionario, diagrama y código; comprobar aislamiento por empresa. Verificación técnica aprobada. [Evidencia](https://github.com/Nexxus-ops/Report-CeTe/blob/main/AV2/diccionario-datos.md). | 6 | Piero | Done |
 | TS34 · Pruebas de dominio, HTTP y navegador | T3-09 | Calidad: pruebas de dominio, HTTP y navegador | Ejecutar compilación, reglas, integración con PostgreSQL y flujo público. Comprobar continuidad de sesión/boleta e idempotencia tras desplegar. Resultado aprobado el 12/11. [Evidencia](https://github.com/Nexxus-ops/CeTe-Api/blob/4df092e49cef5033476add1c7b2caf410d35eac9/tests/api_smoke.py). | 8 | Kevin | Done |
 | TS32 · Docker y publicación | T3-10 | Deployment: publicación y recorrido público | Publicar API refactorizada, frontend integrado y landing por segmento. Confirmar los commits desplegados y acceso público. Continuidad futura de PostgreSQL fuera de este cierre. [Evidencia](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/4). | 6 | Kevin | Done |
-| Presentación · Evidencia del incremento | T3-11 | Presentación: incremento AV2 y Sprint 2 | Existe una presentación técnica editable. Faltan revisión conjunta, actualización de resultados de validación y preparación de la sustentación final. [Evidencia](https://github.com/Nexxus-ops/Report-CeTe/blob/main/AV2/CeTe-AV2-revision-tecnica.pptx). | 4 | Darikson | To Review |
 | Validación · Dos segmentos | T3-12 | Validación: seis fichas AV2 y análisis | Se incorporan las seis fichas entregadas, incluidas las entrevistas de Diego y Piero, con cobertura y análisis diferenciados. La ampliación de la muestra operativa y las mediciones comparativas se trasladan a TF. [Evidencia](https://github.com/Nexxus-ops/Report-CeTe/pull/28). | 6 | Diego y Piero | Done |
 | SO5 · Colaboración y revisión | T3-13 | Registrar roles y evidencias | Matriz LACX, aportes por producto, commits e integraciones. [Evidencia](https://github.com/Nexxus-ops/Report-CeTe/pull/25). | 4 | Diego | Done |
 | About-the-Product · Video del producto | T3-14 | Publicar el video del producto | Demostración y testimonios de ambos segmentos. [Evidencia de publicación](#54-video-about-the-product). | 6 | Darikson | To Review |
 | About-the-Team · Video del equipo | T3-15 | About-the-Team: aportes y reflexión | Montaje del equipo en Canva con clips recibidos y edición en curso. Completar la versión final, revisar los cinco testimonios y publicar enlaces definitivos. [Montaje](https://www.canva.com/d/mA3bW8S9nOk7TK0). | 6 | Equipo | In Process |
-| Comunicación · Informe y conclusiones | T3-16 | Comunicación: conclusiones y coherencia | Informe consolidado: estimaciones retrospectivas, cierre de alcance AV2, seis entrevistas, hallazgos, conclusiones y roadmap para TF. Revisión de estructura y coherencia completada antes de la exportación. [Informe](https://github.com/Nexxus-ops/Report-CeTe). | 4 | Kevin | Done |
+| Comunicación · Informe y conclusiones | T3-16 | Comunicación: conclusiones y coherencia | Informe de AV2 con seis entrevistas, hallazgos, conclusiones y roadmap. [Informe](https://github.com/Nexxus-ops/Report-CeTe). | 4 | Kevin | Done |
 
-**Esfuerzo estimado:** 94 horas-persona. 78 h corresponden a las 13 tareas cerradas y 16 h a las 3 tareas en revisión o en curso.
+**Esfuerzo estimado del backlog mostrado:** 90 horas-persona.
 
-**Estado al 12/11:** 13 tareas en Done, 2 en To Review y 1 en In Process.
+**Estado al 12/11:** 13 tareas en Done, 1 en To Review y 1 en In Process.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -2432,30 +2422,33 @@ La [matriz LACX](#5232-aspect-leaders-and-collaborators) registra los roles del 
 
 | Observación / necesidad | Colaboración y decisión aplicada | Resultado verificable |
 | :--- | :--- | :--- |
-| Consolidar DDD en el backend | Piero aporta estructura e Inventario; Darikson, Ventas y Logística; Liz, consulta histórica de boletas; Kevin, Abastecimiento, Identidad e integración; Diego, revisión e integración transversal. | [API PR #2](https://github.com/Nexxus-ops/CeTe-Api/pull/2): cinco contextos, repositorios y servicios por módulo, manteniendo las 28 operaciones HTTP. |
+| Organizar el backend por contextos | Piero aporta estructura e Inventario; Darikson, Ventas y Logística; Liz, consulta histórica de boletas; Kevin, Abastecimiento, Identidad e integración; Diego, revisión e integración transversal. | [API PR #2](https://github.com/Nexxus-ops/CeTe-Api/pull/2): cinco contextos, repositorios y servicios por módulo, manteniendo las 28 operaciones HTTP. |
 | Corregir acceso y recorrido desde la landing | Darikson aporta CTA para dueños y operarios, Liz integra el cambio y Kevin publica la versión. Se conserva la autoría de cada registro. | [Landing PR #3](https://github.com/Nexxus-ops/nexxus-landing-page/pull/3): destinos reales, ambos idiomas, teclado y móvil comprobados. |
-| Mejorar boleta y claridad de la interfaz | El equipo incorpora el flujo de boleta propuesto por Liz, los aportes de Ventas y la integración del frontend. Kevin consolida la mejora de lectura y controles tras priorizar los comentarios de UI/UX. | [Frontend PR #5](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/5): carrito adaptable, acción visible de boleta y detalle móvil legible, conservando la impresión. Build y recorrido con API local aprobados; nueva versión publicada en Render. |
+| Mejorar boleta y claridad de la interfaz | El equipo incorpora el flujo de boleta propuesto por Liz, los aportes de Ventas y la integración del frontend. Kevin integró las mejoras de lectura y controles. | [Frontend PR #5](https://github.com/Nexxus-ops/FrontEnd-CeTe/pull/5): carrito adaptable, acción visible de boleta y detalle móvil legible, conservando la impresión. Build y recorrido con API local aprobados; nueva versión publicada en Render. |
 | Registrar la participación | El equipo documentó el diseño, la implementación, la revisión y la integración. | [Aportes del equipo](README.md#colaboración-por-producto) · [Integración de frontend](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/f7449ac). |
 | Contrastar el producto con usuarios | Diego entrevistó a Raúl y Carmen. Piero entrevistó a Nicol y Jaime. | [Entrevistas y hallazgos de AV2](#532-registro-de-entrevistas). |
 
 ### 5.2.4. Sprint 4
+
 #### 5.2.4.1. Sprint Planning 4
+
+Planificación de las mejoras de ventas y recepción a partir de la validación de AV2.
 
 | Sprint # | Sprint 4 |
 | :--- | :--- |
 | **Sprint Planning Background** | Incremento del Trabajo Final a partir de los hallazgos de AV2. |
-| Date | **18/11/2026** · inicio del trabajo local, confirmado por Diego. **28/11/2026** · corte de revisión, 10 días después del inicio. |
-| Time | **20:00–21:00 (hora de Lima)** · ventana de planificación de referencia. Se toma la hora de inicio del Sprint 1 y se estima una sesión de 60 minutos. |
+| Date | 2026-11-18 · inicio del trabajo local. |
+| Time | 8:00 PM–9:00 PM (referencia estimada, hora de Lima). |
 | Location | Entorno de trabajo local del equipo Nexxus. |
-| Prepared By | Salazar Marquina, Kevin Junior · consolidación del plan. Campoblanco Guzman, Diego Roberto · confirmación del inicio y del reparto. |
-| Attendees | **Equipo del incremento**<br>Anahua Ancachi, Liz Maribel<br>Campoblanco Guzman, Diego Roberto<br>Montes Chang, Piero Francisco<br>Salazar Marquina, Kevin Junior<br>Salazar Quiche, Darikson Bill |
-| **Sprint 3 Review Summary** | El incremento AV2 integró la API, las boletas históricas y las recepciones parciales. Las sesiones de validación mostraron dificultades al localizar una boleta y al identificar el saldo por recibir. |
-| **Sprint 3 Retrospective Summary** | Las observaciones de AV2 orientaron la selección de dos mejoras acotadas. Para facilitar la revisión, el equipo organizó el alcance por contexto y vinculó cada mejora con pruebas y evidencias. |
+| Prepared By | Salazar Marquina, Kevin Junior. Campoblanco Guzman, Diego Roberto confirmó el inicio y el reparto. |
+| Equipo del incremento | Anahua Ancachi, Liz Maribel<br>Campoblanco Guzman, Diego Roberto<br>Montes Chang, Piero Francisco<br>Salazar Marquina, Kevin Junior<br>Salazar Quiche, Darikson Bill |
+| **Sprint 3 Review Summary** | El equipo integró la API con PostgreSQL y verificó compras, recepciones parciales, ventas, boletas y despachos. Las entrevistas señalaron dificultades para localizar la boleta y comprobar el saldo por recibir. |
+| **Sprint 3 Retrospective Summary** | El reparto por contextos facilitó la integración. El equipo priorizó la navegación en ventas y la confirmación del saldo de recepción. |
 | **Sprint Goal & User Stories** | **US17 / TS10** · Historial de ventas filtrable por fecha.<br>**US41 / TS30** · Consulta y confirmación del saldo al recibir mercadería.<br>**US39** · Verificación de la boleta histórica desde el resultado del filtro. |
 | **Sprint 4 Goal** | *Our focus is on* facilitar la búsqueda de una venta y de su boleta por fecha, y mostrar cuánto queda por recibir después de una recepción parcial.<br>*We believe it delivers* una consulta más directa para el vendedor y una confirmación clara para el operario.<br>*This will be confirmed when* el filtro respete la fecha de Lima, la boleta se abra desde el resultado a 390 px y la recepción muestre el saldo confirmado. |
 | **Sprint 4 Velocity** | **8 SP de referencia para la planificación**, a partir del alcance de US17 y US41. La velocidad efectiva se calcula con las historias aceptadas en la revisión. |
 | **Sum of Story Points** | **8 SP de referencia** · US17 = 3 y US41 = 5. US39 se usa como prueba de regresión y las historias técnicas se estiman dentro de su historia principal. |
-| **Estimated Effort** | **58 horas-persona estimadas** en 12 tareas de 4 a 6 h. Cinco integrantes y 10 días transcurridos hasta el corte, con un promedio de **11,6 h por integrante**. |
+| **Estimated Effort** | **58 horas-persona** en el plan inicial. |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
@@ -2471,7 +2464,7 @@ La [matriz LACX](#5232-aspect-leaders-and-collaborators) registra los roles del 
 
 El [tablero del Sprint 4 en GitHub Projects](https://github.com/orgs/Nexxus-ops/projects/2/views/1) se registró el **28/11/2026** con la vista **Seguimiento TF** y los mismos estados del Sprint 3. Se conservan la [exportación inicial](TF/evidence/sprint4-board-2026-11-28.tsv) y la [exportación tras el cierre de entrevistas](TF/evidence/sprint4-board-2026-11-29.tsv).
 
-Al corte del 29/11, el backlog reúne 7 tareas en **To Review** (36 h estimadas) y 4 en **In Process** (18 h). El equipo cerró la ronda de entrevistas con las dos grabaciones recibidas y retiró **S4-12** del alcance (4 h estimadas). Se conservan las **58 h** del plan inicial y se registran **54 h estimadas** en el alcance vigente.
+**Alcance al 29/11:** 11 tareas y 54 horas-persona estimadas. Hay 7 tareas en To Review (36 h) y 4 en In Process (18 h).
 
 | ID | US / TS | Tarea y entrega | Est. (h) | Responsable | Estado |
 | --- | --- | --- | ---: | --- | --- |
@@ -2486,8 +2479,7 @@ Al corte del 29/11, el backlog reúne 7 tareas en **To Review** (36 h estimadas)
 | S4-09 | Informe | Integrar Sprint 4 y su evidencia en el capítulo V. | 6 | Kevin | To Review |
 | S4-10 | Colaboración | Validar reparto, registrar el tablero y revisar cambios por contexto. | 4 | Diego | In Process |
 | S4-11 | Comunicación | Completar retrospectiva, publicar About-the-Team y registrar enlace, duración y pauta. | 6 | Diego | In Process |
-| S4-12 | US41 | Sesión adicional de operario contemplada en el plan inicial. | 4 | Diego | Fuera de alcance |
-| **Total estimado inicial** | | | **58** | | |
+| **Total vigente** | — | — | **54** | — | — |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -2553,7 +2545,7 @@ Diego confirmó el inicio local del 18/11 y coordinó el reparto por contexto. D
 
 | Observación / necesidad | Colaboración y decisión aplicada | Resultado verificable |
 | :--- | :--- | :--- |
-| Alinear el inicio local y las responsabilidades | Diego confirmó el 18/11 y el reparto por contexto. Kevin consolidó el alcance y las 58 horas-persona estimadas. | [Sprint Planning](#5241-sprint-planning-4) y [líderes y colaboradores](#5242-aspect-leaders-and-collaborators). |
+| Alinear el inicio local y las responsabilidades | Diego confirmó el 18/11 y el reparto por contexto. Kevin preparó el backlog y la estimación inicial. | [Sprint Planning](#5241-sprint-planning-4) y [líderes y colaboradores](#5242-aspect-leaders-and-collaborators). |
 | Rastrear las mejoras desde el hallazgo hasta la prueba | El equipo priorizó filtro de ventas, acceso a la boleta y confirmación del saldo. El tablero registra las tareas y sus responsables. | [Tablero y corte de estados](#5243-sprint-backlog-4). La historia `US41` y la tarea `S4-06` enlazan el hallazgo con la [prueba de recepción](#5245-execution-evidence-for-sprint-review). |
 | Coordinar integración y verificación | El equipo acordó revisar `feature-sprint4` antes de integrarla a `develop` y luego a las ramas de publicación. | [Cambios por repositorio](#5244-development-evidence-for-sprint-review) y [revisiones activas en Render](#5247-software-deployment-evidence-for-sprint-review). |
 
@@ -2742,7 +2734,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 2. **Principio:** Consistencia y estándares; reconocimiento antes que recuerdo.
 * **Descripción:** Nicol intentó seleccionar la fila completa de una venta en lugar del control específico de detalle. La ficha describe una confusión leve, no un bloqueo del flujo.
-* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg).
 * **Recomendación:** Hacer evidente la acción de consultar la boleta; evaluar un enlace en el identificador o una fila accesible por teclado. Mantener la consulta de Sales sin repetir la confirmación de la venta.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2750,7 +2742,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 2. **Principio:** Visibilidad del estado del sistema.
 * **Descripción:** Nicol solicitó ver con mayor claridad el método de pago registrado y conocer el estado de envío del comprobante. La solicitud no demuestra que exista una función de envío.
-* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg).
 * **Recomendación:** Destacar el método realmente registrado. Diferenciar el estado de la venta de una eventual entrega del comprobante; no mostrar un estado de envío ficticio. Definir el envío como alcance futuro si el equipo lo prioriza.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2758,7 +2750,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 1. **Principio:** Flexibilidad y eficiencia de uso.
 * **Descripción:** Nicol propuso que la tarjeta de ventas del día conduzca al historial de esa fecha, evitando una navegación adicional por el menú. Se registra como oportunidad de eficiencia, no como una tarea imposible de realizar.
-* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Nicol](Images/Validation/nicol-av2.jpeg).
 * **Recomendación:** Evaluar un enlace accesible con el filtro del día y respetar los permisos del usuario. Contrastar el criterio de fechas de US17 antes de considerarlo implementado.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2766,7 +2758,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 2. **Principio:** Correspondencia con el mundo real; reconocimiento antes que recuerdo.
 * **Descripción:** En el caso de recibir cuatro de diez unidades, Jaime buscó primero la acción en Inventario y después identificó Compras como el lugar de recepción del pedido. La ficha describe recuperación de la navegación.
-* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg).
 * **Recomendación:** Usar una etiqueta clara como Recibir compra y una ayuda contextual que conecte la orden con su recepción. Procurement debe registrar la recepción y coordinar el saldo con Inventory; no sumar stock desde un atajo que omita la orden.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2774,7 +2766,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 2. **Principio:** Visibilidad del estado del sistema.
 * **Descripción:** Jaime solicitó una confirmación visible del stock resultante después de guardar una recepción, para evitar consultar Inventario solo para comprobar el efecto.
-* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg).
 * **Recomendación:** Mostrar una confirmación solo después del éxito de la API, con cantidad recibida, pendiente y saldo confirmado cuando el contrato lo permita. No calcular un éxito ficticio ni repetir la recepción.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2782,7 +2774,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 * **Severidad propuesta:** 1. **Principio:** Flexibilidad y eficiencia de uso.
 * **Descripción:** Jaime sugirió un acceso desde el inicio a la mercancía pendiente de recibir, especialmente cuando el proveedor está esperando. Se trata de una propuesta de acceso rápido.
-* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg); fotograma específico y marca de tiempo por registrar.
+* **Captura disponible:** [contexto de la entrevista de Jaime](Images/Validation/jaime-av2.jpeg).
 * **Recomendación:** Evaluar un enlace a compras pendientes filtradas, visible para roles autorizados y sin ejecutar automáticamente una recepción. Comprobar que la persona identifica la orden correcta.
 * **Estado de cierre AV2:** hallazgo documentado. La priorización, implementación y revalidación de esta mejora se programan para TF.
 
@@ -2790,7 +2782,7 @@ El equipo propuso las severidades según las [heurísticas de Nielsen](https://w
 
 ## 5.4. Video About-the-Product
 
-**Corrección posterior a AV2.** La landing publicada desde `master` incorpora el reproductor de YouTube y enlaces a los testimonios por segmento. La actualización está disponible en [Render](https://cete-landing-av2.onrender.com/#product-video) y en [GitHub Pages](https://nexxus-ops.github.io/nexxus-landing-page/#product-video). La dueña de negocio interviene en el [minuto 1:00](https://youtu.be/V49TZ5P5Rsk?t=60) y el operario de almacén en el [minuto 1:25](https://youtu.be/V49TZ5P5Rsk?t=85).
+La landing incluye el video y los testimonios por segmento. [Render](https://cete-landing-av2.onrender.com/#product-video) · [GitHub Pages](https://nexxus-ops.github.io/nexxus-landing-page/#product-video) · [Dueña de negocio, 1:00](https://youtu.be/V49TZ5P5Rsk?t=60) · [Operario de almacén, 1:25](https://youtu.be/V49TZ5P5Rsk?t=85).
 
 ![Vista local de la landing con el video y los testimonios de ambos segmentos](AV2/evidence/landing-product-testimonials.png)
 
@@ -2829,7 +2821,6 @@ Los testimonios proceden de las entrevistas de Nicol y Jaime. El montaje utiliza
 | Publicación | Estado |
 | :--- | :--- |
 | YouTube | [Video de presentación de CeTe](https://youtu.be/V49TZ5P5Rsk). |
-| Microsoft Stream | Pendiente de publicación. |
 | Landing | [Video y testimonios de ambos segmentos](https://cete-landing-av2.onrender.com/). |
 
 ---
