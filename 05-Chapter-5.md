@@ -733,6 +733,53 @@ Los cinco integrantes aportaron al incremento mediante diseño, implementación,
 
 **Lectura del resultado.** Las integraciones publicadas y la evidencia enlazada permiten seguir la colaboración entre aspectos del producto. No acreditan automáticamente que todos hayan trabajado el mismo número de horas o en todos los archivos. La tarea documental de colaboración queda consolidada con los aportes y las evidencias disponibles. Los testimonios están en montaje y el performance corresponde a la evaluación del líder. No se atribuyen horarios, asistencia ni declaraciones personales que no constan en las fuentes.
 
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Registro del Sprint 4 |
+| --- | --- |
+| Inicio del trabajo local | **18/11/2026**, comunicado por el equipo y confirmado por Diego Campoblanco. |
+| Corte de este informe | **28/11/2026**, 10 días transcurridos desde el inicio. La fecha de cierre se registrará tras la revisión del equipo. |
+| Reunión de planificación | Hora, lugar y asistencia pendientes de registro. Diego confirmó el inicio local y aceptó el reparto al corte de esta revisión. |
+| Capacidad inicial | **58 horas-persona estimadas** en 12 tareas de 4 a 6 horas. El esfuerzo ejecutado y la velocidad quedan por registrar. |
+| Revisión del Sprint 3 | La API, las boletas y las recepciones parciales quedaron operativas. Las entrevistas de AV2 identificaron dificultades al localizar una boleta y comprobar cuánto quedaba por recibir. Faltaban la publicación del About-the-Team y más evidencia del segmento operativo. |
+| Acciones para el Sprint 4 | Vincular cada hallazgo con una tarea, comprobar los flujos en Docker y conservar evidencias por repositorio y responsable. |
+| Sprint Goal | Facilitar la consulta de ventas y boletas por fecha y confirmar el saldo de una recepción parcial. Verificar los recorridos integrados y completar las evidencias de validación y retrospectiva. |
+| Sprint Review y retrospectiva | Pendientes de la revisión grupal de la rama. |
+
+El Product Backlog estima US17 en 3 SP y US41 en 5 SP. Esas cifras corresponden a las historias completas. La aceptación del alcance de Sprint 4 determinará los puntos que se registren al cierre.
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+| Aspecto | Responsable | Colaboradores | Revisión |
+| --- | --- | --- | --- |
+| Sales (API) | Piero Montes | Darikson, Diego | Contrato, consulta, límites de fecha y aislamiento de empresa. |
+| Sales (frontend) | Darikson Salazar | Piero, Liz | Filtro de fechas y acceso a la boleta desde el resultado. |
+| Procurement y landing | Liz Anahua | Kevin, Diego | Confirmación de recepción, publicación bilingüe del video del equipo. |
+| Integración e informe | Kevin Salazar | Piero, Darikson, Liz | Docker, pruebas, trazabilidad y preparación del despliegue. |
+| Planificación, validación y retrospectiva | Diego Campoblanco | Piero, Darikson, Liz, Kevin | Seguimiento del backlog, revisión de PR, entrevistas y About-the-Team. |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+Estados al corte del 28/11, sujetos a revisión. Los estados se registran en la tabla mientras el equipo crea o habilita el tablero del sprint. Las 58 horas representan estimaciones de tareas.
+
+| ID | US / TS | Tarea y entrega | Est. (h) | Responsable | Estado |
+| --- | --- | --- | ---: | --- | --- |
+| S4-01 | US17 / TS10 | Filtrar `GET /api/v1/sales` por fecha en Lima y documentar los parámetros. | 6 | Piero | To Review |
+| S4-02 | US17 / TS10 | Verificar fechas límite, rango inválido y resultados por empresa. | 4 | Piero | To Review |
+| S4-03 | US41 | Moderar una nueva sesión de validación con operario y adjuntar su ficha y el video. | 4 | Piero | To Do |
+| S4-04 | US17 | Añadir el filtro de fechas bilingüe al historial de ventas. | 6 | Darikson | To Review |
+| S4-05 | US17 / US39 | Probar filtro y boleta en escritorio y móvil y documentar la observación de un dueño o administrador. | 4 | Darikson | In Process · prueba técnica disponible, observación pendiente |
+| S4-06 | US41 / TS30 | Mostrar órdenes pendientes y confirmar el saldo tras una recepción. | 6 | Liz | To Review |
+| S4-07 | Comunicación | Incorporar el About-the-Team a la landing con enlace directo. | 4 | Liz | In Process · sección preparada, enlace final pendiente |
+| S4-08 | Integración | Verificar API y frontend en Docker y repetir el recorrido en Render tras publicar. | 4 | Kevin | In Process · pruebas locales disponibles |
+| S4-09 | Informe | Integrar Sprint 4 y su evidencia en el capítulo V. | 6 | Kevin | To Review |
+| S4-10 | Colaboración | Validar reparto, registrar el tablero y revisar cambios por contexto. | 4 | Diego | In Process · reparto confirmado, tablero y revisión pendientes |
+| S4-11 | Comunicación | Completar retrospectiva, publicar About-the-Team y registrar enlace, duración y pauta. | 6 | Diego | In Process · montaje previo, publicación pendiente |
+| S4-12 | US41 | Moderar otra sesión con un operario y revisar los hallazgos con el equipo. | 4 | Diego | To Do |
+| **Total estimado** | | | **58** | | |
+
 ## 5.3. Validation Interviews
 
 > **Ronda de validación entregada en AV2.** Se conservan dos entrevistas históricas y se incorporan las de Raúl y Carmen, realizadas por Diego Campoblanco, y las de Nicol y Jaime, aportadas por Piero Montes. Hay seis fichas en total; la cobertura de la ronda actual se desglosa al final de 5.3.2. Se cierra la incorporación de las seis fichas disponibles y se conserva su procedencia y alcance. La ampliación de la muestra y la medición comparativa de los indicadores se programan para TF; los enlaces consolidados y los tiempos de edición se completarán con las publicaciones audiovisuales.
