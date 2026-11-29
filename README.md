@@ -341,6 +341,7 @@ La tabla conserva cuatro niveles de esquema. Cada capítulo puede desplegarse pa
         - [5.3.2. Registro de Entrevistas](05-Chapter-5.md#532-registro-de-entrevistas)
             - [Entrevistas de validación aportadas por Diego Campoblanco](05-Chapter-5.md#entrevistas-de-validación-aportadas-por-diego-campoblanco)
             - [Entrevistas de validación aportadas por Piero Montes](05-Chapter-5.md#entrevistas-de-validación-aportadas-por-piero-montes)
+            - [Entrevistas del Sprint 4](05-Chapter-5.md#entrevistas-del-sprint-4)
             - [5.3.2.1. Cobertura de la ronda de validación](05-Chapter-5.md#5321-cobertura-de-la-ronda-de-validación)
         - [5.3.3. Evaluaciones según heurísticas](05-Chapter-5.md#533-evaluaciones-según-heurísticas)
             - [5.3.3.1. Registro histórico de hallazgos](05-Chapter-5.md#5331-registro-histórico-de-hallazgos)
@@ -2522,25 +2523,25 @@ Las horas-persona dimensionan el trabajo y los puntos reflejan la estimación de
 
 #### 5.2.4.3. Sprint Backlog 4
 
-El [tablero del Sprint 4 en GitHub Projects](https://github.com/orgs/Nexxus-ops/projects/2/views/1) se registró el **28/11/2026** con la vista **Seguimiento TF** y los mismos estados del Sprint 3. La [exportación de GitHub](TF/evidence/sprint4-board-2026-11-28.tsv) conserva el corte de las 12 tarjetas con responsable y esfuerzo estimado.
+El [tablero del Sprint 4 en GitHub Projects](https://github.com/orgs/Nexxus-ops/projects/2/views/1) se registró el **28/11/2026** con la vista **Seguimiento TF** y los mismos estados del Sprint 3. Se conservan la [exportación inicial](TF/evidence/sprint4-board-2026-11-28.tsv) y la [exportación tras el cierre de entrevistas](TF/evidence/sprint4-board-2026-11-29.tsv).
 
-Al corte del 28/11, el backlog reúne 5 tareas en **To Review** (28 h estimadas), 5 en **In Process** (22 h) y 2 en **To Do** (8 h). La distribución estimada es de 14 h para Piero, 10 h para Darikson, 10 h para Liz, 10 h para Kevin y 14 h para Diego.
+Al corte del 29/11, el backlog reúne 7 tareas en **To Review** (36 h estimadas) y 4 en **In Process** (18 h). El equipo cerró la ronda de entrevistas con las dos grabaciones recibidas y retiró **S4-12** del alcance (4 h estimadas). Se conservan las **58 h** del plan inicial y se registran **54 h estimadas** en el alcance vigente.
 
 | ID | US / TS | Tarea y entrega | Est. (h) | Responsable | Estado |
 | --- | --- | --- | ---: | --- | --- |
 | S4-01 | US17 / TS10 | Filtrar `GET /api/v1/sales` por fecha en Lima y documentar los parámetros. | 6 | Piero | To Review |
 | S4-02 | US17 / TS10 | Verificar fechas límite, rango inválido y resultados por empresa. | 4 | Piero | To Review |
-| S4-03 | US41 | Moderar una nueva sesión de validación con operario y adjuntar su ficha y el video. | 4 | Piero | To Do |
+| S4-03 | US41 | Registrar la entrevista del segmento operativo y sus pantallas observadas. [Video](https://youtu.be/orFDezXDYOk) | 4 | Piero | To Review |
 | S4-04 | US17 | Añadir el filtro de fechas bilingüe al historial de ventas. | 6 | Darikson | To Review |
-| S4-05 | US17 / US39 | Probar filtro y boleta en escritorio y móvil y documentar la observación de un dueño o administrador. | 4 | Darikson | In Process |
+| S4-05 | US17 / US39 | Vincular la prueba técnica de filtro y boleta con el registro audiovisual de un dueño o administrador. [Video](https://youtu.be/h67JkepRK2s) | 4 | Darikson | To Review |
 | S4-06 | US41 / TS30 | Mostrar órdenes con saldo por recibir y confirmar el saldo tras una recepción. | 6 | Liz | To Review |
 | S4-07 | Comunicación | Incorporar el About-the-Team a la landing con enlace directo. | 4 | Liz | In Process |
 | S4-08 | Integración | Verificar API y frontend en Docker y repetir el recorrido en Render tras publicar. | 4 | Kevin | In Process |
 | S4-09 | Informe | Integrar Sprint 4 y su evidencia en el capítulo V. | 6 | Kevin | To Review |
 | S4-10 | Colaboración | Validar reparto, registrar el tablero y revisar cambios por contexto. | 4 | Diego | In Process |
 | S4-11 | Comunicación | Completar retrospectiva, publicar About-the-Team y registrar enlace, duración y pauta. | 6 | Diego | In Process |
-| S4-12 | US41 | Moderar otra sesión con un operario y revisar los hallazgos con el equipo. | 4 | Diego | To Do |
-| **Total estimado** | | | **58** | | |
+| S4-12 | US41 | Sesión adicional de operario contemplada en el plan inicial. | 4 | Diego | Fuera de alcance |
+| **Total estimado inicial** | | | **58** | | |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -2570,6 +2571,8 @@ El filtro reutiliza los servicios, el agregado `Sale` y el repositorio del conte
 | Sección de video | En local se comprobó a 390 px la navegación por teclado, los textos en ambos idiomas y el enlace alternativo usando un video de prueba. La sección quedó oculta sin configurar el ID definitivo. | [Cambio de landing](https://github.com/Nexxus-ops/nexxus-landing-page/commit/feca9ac) |
 
 Las pruebas automáticas y las capturas emplean registros ficticios. La sesión de Jaime sobre la aplicación y la de Luis sobre el prototipo se documentan en [Validación](#53-validation-interviews).
+
+El corte del Sprint 4 incorpora las dos nuevas grabaciones por segmento como evidencia cualitativa. El [registro de entrevistas](#532-registro-de-entrevistas) identifica las pantallas observadas. Las pruebas de filtro de ventas y de recepción parcial se sustentan en la evidencia técnica de esta sección.
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -2614,12 +2617,12 @@ Los acuerdos de planificación e integración se registraron en [Project details
 
 ## 5.3. Validation Interviews
 
-> **Ronda de validación entregada en AV2.** Se conservan dos entrevistas históricas y se incorporan las de Raúl y Carmen, realizadas por Diego Campoblanco, y las de Nicol y Jaime, aportadas por Piero Montes. Hay seis fichas en total; la cobertura de la ronda actual se desglosa al final de 5.3.2. Se cierra la incorporación de las seis fichas disponibles y se conserva su procedencia y alcance. La ampliación de la muestra y la medición comparativa de los indicadores se programan para TF; los enlaces consolidados y los tiempos de edición se completarán con las publicaciones audiovisuales.
+> **Rondas de validación AV2 y Sprint 4.** El registro conserva seis fichas del corte AV2 e incorpora dos grabaciones del Sprint 4, una por segmento. La cobertura acumulada y el alcance observado se detallan al final de 5.3.2.
 
 ### 5.3.1. Diseño de entrevistas
 
 Para el proceso de validación, hemos diseñado sesiones interactivas donde los usuarios evalúan nuestros productos digitales de CeTe, basándonos en escenarios reales de uso.
-El protocolo utiliza la landing y la aplicación desplegadas para **ambos segmentos**, según los permisos de cada rol. Las mediciones comparativas y la ampliación de la muestra continúan en TF. Las dos entrevistas históricas conservan las condiciones en que se realizaron, incluida la evaluación de Figma por Luis; no se reclasifican como pruebas de la aplicación AV2.
+El protocolo propone evaluar la landing y la aplicación con **ambos segmentos**, según los permisos de cada rol. El registro describe el alcance observado en cada sesión y conserva las condiciones originales de las entrevistas históricas, incluida la evaluación de Figma por Luis.
 
 | Segmento | Tareas en la landing | Tareas en la aplicación | Registro esperado |
 | :--- | :--- | :--- | :--- |
@@ -2726,18 +2729,30 @@ Piero Montes entregó las fichas, enlaces y capturas de las siguientes entrevist
 
 * **Resumen de la evaluación (aportado por Piero):** El usuario interactuó con la Landing Page y la plataforma de prueba asumiendo el rol de operario de almacén. Comprendió rápidamente que el sistema está enfocado en organizar la parte operativa, controlando entradas, salidas y órdenes de compra. Durante la tarea de registrar una recepción parcial de mercadería (llegaron 4 de 10 unidades), presentó una leve confusión en la navegación inicial: se dirigió primero a la pestaña de "Inventario" intentando sumar los productos de forma directa, hasta darse cuenta de que debía ir a "Compras" para descontar desde el pedido original al proveedor. Valoró mucho que el sistema actualice los saldos pendientes al instante, ya que esto le evitaría tener que marcar guías físicas y avisar por WhatsApp a otras áreas. Como sugerencias críticas, señaló que hace falta un mensaje de alerta visible tras guardar que confirme el nuevo stock total ("El stock subió de X a Y"), para no tener que ir a verificarlo al inventario. Además, recomendó implementar un botón de acceso directo en el inicio que diga "Recibir mercadería pendiente" para agilizar la recepción cuando el proveedor ya está en la puerta.
 
-Las cuatro primeras fichas conservan pendientes sus fechas, marcas de tiempo, duración y enlaces a Microsoft Stream. Las fichas 5 y 6 incorporan las fechas confirmadas y la duración de cada archivo individual; el video consolidado en Stream y sus marcas de inicio siguen pendientes. Los resúmenes recogen apreciaciones de los entrevistados, no métricas de efectividad medidas por el equipo.
+#### Entrevistas del Sprint 4
+
+**Entrevista de Validación 7 (Segmento 1 - Dueño o Administrador)**
+
+- **Entrevistador:** Darikson Salazar.
+- **Video individual:** [Entrevista a dueño o administrador](https://youtu.be/h67JkepRK2s) · duración `02:11` según el reproductor.
+- **Evidencia visual:** se observan el panel de inicio y el formulario de Compras y recepciones en CeTe. El registro aporta evidencia del recorrido de interfaz para el segmento administrativo. [Vista del panel](https://youtu.be/h67JkepRK2s?t=65)
+
+**Entrevista de Validación 8 (Segmento 2 - Operario de Almacén)**
+
+- **Entrevistador:** Piero Montes.
+- **Video individual:** [Entrevista a operario de almacén](https://youtu.be/orFDezXDYOk) · duración `02:05` según el reproductor.
+- **Evidencia visual:** se observa el Control de Inventario de CeTe con un listado de productos y existencias. El registro aporta evidencia del recorrido de interfaz para el segmento operativo. [Vista del inventario](https://youtu.be/orFDezXDYOk?t=62)
+
+**Corte de incorporación · 29/11/2026.** Los enlaces contienen las grabaciones individuales. La revisión documental recoge las pantallas observadas. El éxito de las tareas de filtro, boleta y recepción parcial se documenta en las [pruebas técnicas de Sprint 4](#5245-execution-evidence-for-sprint-review).
 
 #### 5.3.2.1. Cobertura de la ronda de validación
 
-| Segmento | Registro histórico | Nuevas entrevistas AV2 recibidas | Resultado del corte y continuidad |
-| :--- | :--- | :--- | :--- |
-| Dueños y administradores | Jesús: evaluación histórica de la landing. | Raúl, Carmen y Nicol. | Tres fichas nuevas incorporadas al cierre AV2. La observación de uso y los metadatos audiovisuales se conservan con el alcance de cada ficha. |
-| Operarios de almacén | Luis: evaluación histórica de mockups en Figma. | Jaime: evaluación de la plataforma de prueba, incluida recepción parcial. | Una ficha nueva sobre la plataforma. Ampliar la muestra operativa con al menos dos participantes adicionales en TF para contrastar los hallazgos sobre la aplicación. |
+| Segmento | Registro histórico | Entrevistas nuevas de AV2 | Entrevistas del Sprint 4 | Total de registros |
+| :--- | :--- | :--- | :--- | ---: |
+| Dueños y administradores | Jesús · evaluación de la landing. | Raúl, Carmen y Nicol. | Entrevista de Darikson · recorrido por la aplicación. | 5 |
+| Operarios de almacén | Luis · evaluación de mockups en Figma. | Jaime · aplicación de prueba y recepción parcial. | Entrevista de Piero · recorrido por Control de Inventario. | 3 |
 
-**Evidencia pendiente del segmento operativo.** La observación de AV2 solicita un video adicional. La próxima sesión debe mostrar a un operario usando la landing y la aplicación, con un enlace accesible para evaluación y marcas de tiempo para las tareas y los hallazgos. Para acreditar tres sesiones sobre la aplicación, tomando como base la entrevista a Jaime, hacen falta dos sesiones nuevas. Se mantiene la ficha de Luis como evidencia histórica del prototipo de Figma.
-
-El total acumulado es de **cuatro dueños/administradores y dos operarios**. No se suma la prueba histórica de Figma a la muestra de uso de la aplicación AV2. Las duraciones de los videos no son tiempos de ejecución de tareas ni permiten calcular los indicadores G1–G3. Los enlaces individuales de YouTube tampoco sustituyen el consolidado en Microsoft Stream y sus marcas de inicio.
+El equipo cerró la ronda del Sprint 4 con **dos grabaciones nuevas** y **ocho registros acumulados**. En el segmento operativo, dos registros corresponden al uso de la aplicación y uno al prototipo en Figma. La cobertura reportada conserva esa distinción. Las duraciones describen los archivos de video y los indicadores G1–G3 requieren mediciones específicas por tarea.
 
 ### 5.3.3. Evaluaciones según heurísticas
 
@@ -2923,13 +2938,14 @@ El incremento AV2 conecta la aplicación Vue con una API propia en C# y PostgreS
 | G2: lograr 90% de coincidencia del stock. | Las pruebas técnicas comprueban recepciones, ventas y anulaciones con datos ficticios. La ficha de Jaime describe una recepción de cuatro de diez unidades, pero no aporta una medición de conciliación con la muestra requerida. | Medición programada para TF: conciliar las cantidades durante las sesiones y documentar coincidencias y diferencias. |
 | G3: lograr 80% de éxito sin ayuda al consultar boleta y cambiar idioma. | Hay pruebas de navegador de boleta, teclado e idioma. La ficha de Nicol aporta una dificultad para localizar la boleta, sin un registro completo de éxito por participante en ambos segmentos. | Medición programada para TF: medir éxito, tiempo y errores sin asistencia con la muestra requerida; la automatización no sustituye esa medición. |
 
-El registro contiene seis fichas: cuatro de dueños/administradores —Jesús, Raúl, Carmen y Nicol— y dos de operarios —Luis y Jaime—. La ronda nueva de AV2 reúne tres dueños/administradores y un operario. Luis evaluó Figma en la entrega histórica y se conserva esa distinción. El cierre documental AV2 incorpora las seis fichas disponibles; para TF se programa ampliar la muestra operativa con al menos dos participantes adicionales, completar las mediciones comparativas y revalidar las mejoras. Los metadatos de edición y el consolidado audiovisual se incorporarán cuando se publiquen los archivos correspondientes.
+El cierre de AV2 reunió seis fichas. En el Sprint 4 se incorporaron dos videos: una entrevista al segmento administrativo aportada por Darikson Salazar y otra al segmento de almacén aportada por Piero Montes. El corte final reúne **ocho registros**. Para operarios se documentan dos sesiones con la aplicación y la sesión histórica de Luis con Figma. Los videos complementan la evidencia cualitativa de los recorridos. [Registro de entrevistas](05-Chapter-5.md#entrevistas-del-sprint-4)
 
 #### Recomendaciones y roadmap
 
 | Prioridad | Próximo resultado | Criterio para considerarlo cerrado |
 | :--- | :--- | :--- |
-| Cierre documental de AV2 | Incorporar la ronda de seis entrevistas y sus hallazgos. | Fichas y capturas integradas, cobertura diferenciada y evaluación documental registrada. Ampliación de muestra y revalidación programadas para TF. |
+| Cierre documental de AV2 | Incorporar la ronda de seis entrevistas y sus hallazgos. | Fichas y capturas integradas, cobertura diferenciada y evaluación documental registrada. |
+| Cierre de entrevistas de TF | Incorporar las dos grabaciones del Sprint 4. | Registro audiovisual por segmento y alcance de las tareas actualizado en el backlog. |
 | Cierre de AV2 | Completar la distribución audiovisual de Product y Team y enlazar la navegación del incremento. | Product editado y publicado en [YouTube](https://youtu.be/V49TZ5P5Rsk) el 13/11/2026, con duración aproximada de 2:20. Quedan Stream, incrustación en la landing y publicación final de Team. Los clips de IA se identifican como ilustraciones. |
 | Cierre de AV2 | Consolidar colaboración y entregables. | Aportes y evidencias documentados; estimaciones retrospectivas identificadas. Performance actualizado con la evaluación de 20/20 para los cinco integrantes indicada por el equipo; conservar coherencia entre informe, PDF, presentación y videos. |
 | Siguiente iteración | Evaluar la navegación móvil, el ingreso manual y las alertas priorizadas por usuarios. | Prototipar y validar una solución, vincularla al backlog y medir si disminuye la dificultad observada. |
