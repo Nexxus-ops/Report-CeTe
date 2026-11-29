@@ -780,6 +780,61 @@ Estados al corte del 28/11, sujetos a revisión. Los estados se registran en la 
 | S4-12 | US41 | Moderar otra sesión con un operario y revisar los hallazgos con el equipo. | 4 | Diego | To Do |
 | **Total estimado** | | | **58** | | |
 
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Los incrementos se someten a revisión en `feature-sprint4`. Los commits enlazados usan su fecha de creación en Git y el campo `Sprint-Owner` identifica al responsable acordado de revisar y cerrar cada tarea.
+
+| Tareas | Repositorio | Commit | Cambio verificable |
+| --- | --- | --- | --- |
+| S4-01 | CeTe-Api | [`6593f0c`](https://github.com/Nexxus-ops/CeTe-Api/commit/6593f0c) | Sales traduce `from` y `to` a un intervalo UTC que incluye el día completo en Lima. El repositorio filtra por fecha conservando el alcance de empresa. |
+| S4-02 | CeTe-Api | [`8e27edd`](https://github.com/Nexxus-ops/CeTe-Api/commit/8e27edd) | Pruebas del rango, validación, aislamiento y límites de medianoche. |
+| S4-04 | FrontEnd-CeTe | [`1297e89`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/1297e89) | Filtro bilingüe, contador y acceso a la boleta. La consulta filtrada se mantiene independiente de la lista de ventas que usa Despachos. |
+| S4-06 | FrontEnd-CeTe | [`df4fbbb`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/df4fbbb) | Vista de órdenes pendientes y confirmación del saldo con datos actualizados. El comando de recepción de Procurement conserva las reglas de inventario. |
+| S4-05 / S4-08 | FrontEnd-CeTe | [`19fad31`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/19fad31) | Regresión de filtro, boleta y recepción desde el navegador, con prueba móvil en español. |
+| S4-04 / S4-05 | FrontEnd-CeTe | [`fc7bfd6`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/fc7bfd6) | Filas móviles con el botón de boleta visible y prueba de apertura a 390 px. |
+| S4-07 | nexxus-landing-page | [`feca9ac`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/feca9ac) | Sección bilingüe con reproductor bajo demanda y enlace de YouTube. La sección se habilita al ingresar el ID del video definitivo. |
+| S4-09 / S4-10 | Report-CeTe | [`c91bff9`](https://github.com/Nexxus-ops/Report-CeTe/commit/c91bff9) | Inicio local del 18/11 y reparto acordado. La rama del informe incorpora las evidencias del corte. |
+
+El filtro reutiliza los servicios, el agregado `Sale` y el repositorio del contexto Sales. La confirmación de recepción consulta el estado persistido de la orden. Las fronteras DDD, la topología C4 y el esquema de PostgreSQL se mantienen vigentes para el incremento.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+| Escenario | Resultado local | Evidencia |
+| --- | --- | --- |
+| Historial por fecha | La API incluye el día seleccionado en Lima, devuelve vacío fuera del rango y rechaza un rango invertido o una fecha inválida con `422`. Una segunda empresa recibe solo sus resultados. | [Pruebas HTTP](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/api_smoke.py) · [Filtro en escritorio](TF/evidence/sales-date-filter.png) |
+| Filtro móvil y boleta | A 390 px se mostró el filtro en español y el botón de la boleta quedó visible en la fila. La boleta histórica se abrió desde el resultado con ese ancho. | [Filtro en móvil](TF/evidence/sales-date-filter-mobile.png) · [Prueba de navegador](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/fc7bfd6/tests/browser/full-flow.cjs) |
+| Recepción parcial y saldo | La prueba de API recibió 4 de 10, rechazó una cantidad superior al saldo y completó las 6 restantes. El navegador comprobó la vista con un pedido de 2: tras recibir 1 mostró el saldo de 1 y retiró la orden de pendientes al completarla. | [Prueba HTTP](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/api_smoke.py) · [Confirmación en frontend](TF/evidence/purchases-pending.png) |
+| Regresión de flujos | Pasaron la compilación de Vue y las pruebas HTTP, de dominio y de navegador. Cubren stock, autenticación, permisos, boleta, anulaciones y transiciones de despacho con datos ficticios. | [Prueba de dominio](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/Domain/Program.cs) · [Prueba de navegador](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/fc7bfd6/tests/browser/full-flow.cjs) |
+| Sección de video | En local se comprobó a 390 px la navegación por teclado, los textos en ambos idiomas y el enlace alternativo usando un video de prueba. La sección quedó oculta sin configurar el ID definitivo. | [Cambio de landing](https://github.com/Nexxus-ops/nexxus-landing-page/commit/feca9ac) |
+
+La siguiente ronda debe asociar las tareas con observaciones de usuarios. Para el segmento operativo, Jaime aporta una sesión sobre la aplicación en AV2 y la sesión histórica de Luis corresponde al prototipo. Quedan pendientes dos sesiones nuevas con la aplicación para contar con tres de ese tipo. Las pruebas automáticas y las capturas emplean registros ficticios.
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Scalar se comprobó con la API de Sprint 4 en Docker. Las capturas muestran ejemplos del contrato OpenAPI. Los resultados de las solicitudes HTTP están enlazados en la sección anterior.
+
+| Contexto | Operación | Parámetro, solicitud y respuesta | Evidencia en Scalar |
+| --- | --- | --- | --- |
+| Sales | `GET /api/v1/sales` | `from` y `to` opcionales, en `AAAA-MM-DD` y hora de Lima. Por ejemplo, `?from=2026-11-28&to=2026-11-28`. `200` devuelve un arreglo y `422` informa un formato o rango inválido. | [Historial de ventas](TF/evidence/scalar-sales-range.png) |
+| Sales | `GET /api/v1/sales/{id}/receipt` | El UUID de la venta identifica la boleta. Con el rol adecuado, `200` devuelve sus datos históricos y `404` indica que no está disponible para la empresa. | [Boleta histórica](TF/evidence/scalar-sales-receipt.png) |
+| Procurement | `POST /api/v1/purchases/{id}/receive` | Se envía la cantidad físicamente recibida. `200` confirma la recepción y `422` rechaza una cantidad superior a la pendiente. | [Recepción parcial](TF/evidence/scalar-purchase-receive.png) |
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Entorno | Revisión | Evidencia al corte |
+| --- | --- | --- |
+| API y PostgreSQL en Docker Compose | CeTe-Api `8e27edd` | La API quedó disponible en `127.0.0.1:5080`, PostgreSQL pasó el control de salud y `/health` respondió `healthy`. |
+| Frontend y landing locales | FrontEnd-CeTe `fc7bfd6` y landing `feca9ac` | Compilación de Vue, ejecución integrada en navegador y verificación de la landing servida por HTTP local. |
+| Render | Sprint 4 en revisión | Tras aprobar `feature-sprint4`, publicar la API antes que el frontend y repetir los recorridos de esta sección. Registrar SHA desplegado, fecha, URL y captura. [API](https://cete-api-av2.onrender.com/health) · [Aplicación](https://cete-web-av2.onrender.com/) · [Landing](https://cete-landing-av2.onrender.com/) |
+
+La rama de revisión se publica en GitHub. La promoción a `develop` y a las ramas estables `main` o `master` queda pendiente de la revisión del equipo.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Diego confirmó el inicio local del 18/11 y aceptó el reparto de la sección 5.2.4.2. La coordinación para revisar cambios une a Piero y Darikson en el contrato de Sales, a Liz y Kevin en la prueba de recepciones y a Diego con Piero en la siguiente ronda de validación. Los nombres del backlog identifican responsabilidades. La autoría de los cambios, la revisión y la aceptación se acreditan con el historial y las evidencias de cada integrante.
+
+Para la retrospectiva, revisar un caso completo desde el hallazgo hasta la prueba: la dificultad para confirmar lo pendiente, `US41`, `S4-06` y la comprobación del saldo en el navegador. Cuando se tengan las sesiones nuevas, registrar también en `5.3` si los operarios identifican el saldo sin ayuda. Quedan por adjuntar el tablero del Sprint 4, los resultados de la revisión del equipo y los enlaces definitivos del About-the-Team.
+
 ## 5.3. Validation Interviews
 
 > **Ronda de validación entregada en AV2.** Se conservan dos entrevistas históricas y se incorporan las de Raúl y Carmen, realizadas por Diego Campoblanco, y las de Nicol y Jaime, aportadas por Piero Montes. Hay seis fichas en total; la cobertura de la ronda actual se desglosa al final de 5.3.2. Se cierra la incorporación de las seis fichas disponibles y se conserva su procedencia y alcance. La ampliación de la muestra y la medición comparativa de los indicadores se programan para TF; los enlaces consolidados y los tiempos de edición se completarán con las publicaciones audiovisuales.

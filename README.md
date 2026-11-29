@@ -79,11 +79,12 @@ Proyecto
         <tr><td><strong>AV2 (cierre documental de Sprint 3)</strong></td><td>12/11/2026</td><td>Kevin Salazar · integración del equipo</td><td>Planificación y esfuerzo retrospectivos identificados como estimaciones; cierre del incremento implementado y de las seis fichas entregadas; análisis y continuidad para TF. Montaje de Team en Canva enlazado como material en edición.</td></tr>
         <tr><td><strong>AV2 (revisión final del informe)</strong></td><td>12/11/2026</td><td>Kevin Salazar · consolidación editorial</td><td>Control de fuentes de descubrimiento y comparación comercial, escenario inválido de recepción, trazabilidad de wireflows con AV2, clases de Identidad, captura del tablero al cierre y enlace de Team corregido. Exportación completa con carátula, índice navegable y verificación visual de páginas.</td></tr>
         <tr><td><strong>AV2 (About-the-Product publicado)</strong></td><td>13/11/2026</td><td>Kevin Salazar · edición y publicación; Piero Montes · entrevistas de validación</td><td>Montaje de aproximadamente 2:20 con demostración real y dos segmentos, narración y créditos. Publicación no listada en YouTube, captura de reproducción y pauta de contenido incorporadas. Se mantienen pendientes Stream e incrustación en la landing.</td></tr>
+        <tr><td><strong>TF (Sprint 4 en revisión)</strong></td><td>28/11/2026</td><td>Nexxus · planificación y consolidación técnica</td><td>Inicio local el 18/11, reparto por contexto, filtro de ventas, saldo de recepción, evidencias de Scalar y pruebas integradas. Pendientes de revisión, validación y publicación detallados en 5.2.4.</td></tr>
     </table>
 </div>
 </div>
 
-> **Accesos AV2:** [Landing](https://cete-landing-av2.onrender.com/) · [Frontend](https://cete-web-av2.onrender.com/) · [Swagger](https://cete-api-av2.onrender.com/swagger).
+> **Accesos AV2:** [Landing](https://cete-landing-av2.onrender.com/) · [Frontend](https://cete-web-av2.onrender.com/) · [Scalar](https://cete-api-av2.onrender.com/scalar/v1).
 
 > **Lectura de AV2.** Sprint 1 y Sprint 2 conservan el registro histórico. El incremento actual se presenta en [5.2.3. Sprint 3](05-Chapter-5.md#523-sprint-3--consolidación-av2). El cierre conserva las estimaciones retrospectivas, los resultados comprobados, las seis entrevistas entregadas y la continuidad hacia TF. Los enlaces audiovisuales se actualizarán al completar la edición.
 
@@ -326,6 +327,15 @@ La tabla conserva cuatro niveles de esquema. Cada capítulo puede desplegarse pa
             - [5.2.3.6. Services Documentation Evidence for Sprint Review](05-Chapter-5.md#5236-services-documentation-evidence-for-sprint-review)
             - [5.2.3.7. Software Deployment Evidence for Sprint Review](05-Chapter-5.md#5237-software-deployment-evidence-for-sprint-review)
             - [5.2.3.8. Team Collaboration Insights during Sprint](05-Chapter-5.md#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4](05-Chapter-5.md#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4](05-Chapter-5.md#5241-sprint-planning-4)
+            - [5.2.4.2. Aspect Leaders and Collaborators](05-Chapter-5.md#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4](05-Chapter-5.md#5243-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review](05-Chapter-5.md#5244-development-evidence-for-sprint-review)
+            - [5.2.4.5. Execution Evidence for Sprint Review](05-Chapter-5.md#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review](05-Chapter-5.md#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review](05-Chapter-5.md#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint](05-Chapter-5.md#5248-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](05-Chapter-5.md#53-validation-interviews)
         - [5.3.1. Diseño de entrevistas](05-Chapter-5.md#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](05-Chapter-5.md#532-registro-de-entrevistas)
@@ -1094,7 +1104,7 @@ Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculad
 | 17 | TS09 | TS | GET /api/v1/inventory/{id}/history | US14 | Incluido en US | En revisión |
 | 18 | US40 | US | Registrar orden de compra | **Como** encargado de almacén,<br>**deseo** registrar una orden a un proveedor,<br>**para** organizar el reabastecimiento sin confundirlo con la recepción física. | 5 | En revisión |
 | 19 | TS29 | TS | GET y POST /api/v1/purchases | US40 | Incluido en US | En revisión |
-| 20 | US41 | US | Recibir compra parcialmente | **Como** encargado de almacén,<br>**deseo** registrar entregas parciales,<br>**para** controlar el stock recibido y el saldo de una compra. | 5 | En revisión |
+| 20 | US41 | US | Recibir compra parcialmente | **Como** encargado de almacén,<br>**deseo** registrar entregas parciales,<br>**para** controlar el stock recibido y el saldo de una compra. | 5 | En revisión Sprint 4: confirmación de saldo verificada localmente |
 
 ### 3.3.2. Prioridades 21–40
 
@@ -1113,7 +1123,7 @@ Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculad
 | 31 | TS18 | TS | GET /api/v1/analytics/dashboard | US23 | Incluido en US | En revisión |
 | 32 | TS35 | TS | GET /api/v1/integrations/exchange-rates | US23 | Incluido en US | En revisión |
 | 33 | US38 | US | Dashboard: Panel de Resumen de Inventario | **Como** dueño,<br>**deseo** ver una sección en el dashboard que liste rápidamente los productos próximos a agotarse,<br>**para** tomar decisiones inmediatas de reabastecimiento. | 2 | En revisión |
-| 34 | US17 | US | Historial de Ventas | **Como** participante autorizado,<br>**deseo** consultar transacciones pasadas,<br>**para** llevar el control de ingresos diarios. | 3 | Parcial: filtro de fechas pendiente |
+| 34 | US17 | US | Historial de Ventas | **Como** participante autorizado,<br>**deseo** consultar transacciones pasadas,<br>**para** llevar el control de ingresos diarios. | 3 | En revisión Sprint 4: filtro de fechas disponible en la rama de revisión |
 | 35 | TS10 | TS | GET /api/v1/sales | US17 | Incluido en US | En revisión |
 | 36 | US18 | US | Anulación de Venta | **Como** dueño,<br>**deseo** revertir una venta equivocada,<br>**para** corregir métricas y devolver stock. | 5 | En revisión |
 | 37 | TS13 | TS | PATCH /api/v1/sales/{id}/cancel | US18 | Incluido en US | En revisión |
@@ -1746,7 +1756,7 @@ Las fuentes se fijan al commit desplegado `4df092e49cef5033476add1c7b2caf410d35e
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
-[Configuración](#51-software-configuration-management) · [Sprint 1](#521-sprint-1) · [Sprint 2](#522-sprint-2) · [Sprint 3 / AV2](#523-sprint-3--consolidación-av2) · [Validación](#53-validation-interviews)
+[Configuración](#51-software-configuration-management) · [Sprint 1](#521-sprint-1) · [Sprint 2](#522-sprint-2) · [Sprint 3 / AV2](#523-sprint-3--consolidación-av2) · [Sprint 4](#524-sprint-4) · [Validación](#53-validation-interviews)
 
 ## 5.1. Software Configuration Management
 
@@ -2478,6 +2488,108 @@ Los cinco integrantes aportaron al incremento mediante diseño, implementación,
 | Contrastar el producto con usuarios | Diego entrega las entrevistas de Raúl y Carmen; Piero entrega las de Nicol y Jaime con fichas, capturas y enlaces. Las recomendaciones se registran antes de decidir las siguientes mejoras. | [Entrevistas incorporadas](#532-registro-de-entrevistas). Las seis fichas recibidas conforman la ronda entregada de AV2; la ampliación de la muestra y la revalidación se programan para TF. |
 
 **Lectura del resultado.** Las integraciones publicadas y la evidencia enlazada permiten seguir la colaboración entre aspectos del producto. No acreditan automáticamente que todos hayan trabajado el mismo número de horas o en todos los archivos. La tarea documental de colaboración queda consolidada con los aportes y las evidencias disponibles. Los testimonios están en montaje y el performance corresponde a la evaluación del líder. No se atribuyen horarios, asistencia ni declaraciones personales que no constan en las fuentes.
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo | Registro del Sprint 4 |
+| --- | --- |
+| Inicio del trabajo local | **18/11/2026**, comunicado por el equipo y confirmado por Diego Campoblanco. |
+| Corte de este informe | **28/11/2026**, 10 días transcurridos desde el inicio. La fecha de cierre se registrará tras la revisión del equipo. |
+| Reunión de planificación | Hora, lugar y asistencia pendientes de registro. Diego confirmó el inicio local y aceptó el reparto al corte de esta revisión. |
+| Capacidad inicial | **58 horas-persona estimadas** en 12 tareas de 4 a 6 horas. El esfuerzo ejecutado y la velocidad quedan por registrar. |
+| Revisión del Sprint 3 | La API, las boletas y las recepciones parciales quedaron operativas. Las entrevistas de AV2 identificaron dificultades al localizar una boleta y comprobar cuánto quedaba por recibir. Faltaban la publicación del About-the-Team y más evidencia del segmento operativo. |
+| Acciones para el Sprint 4 | Vincular cada hallazgo con una tarea, comprobar los flujos en Docker y conservar evidencias por repositorio y responsable. |
+| Sprint Goal | Facilitar la consulta de ventas y boletas por fecha y confirmar el saldo de una recepción parcial. Verificar los recorridos integrados y completar las evidencias de validación y retrospectiva. |
+| Sprint Review y retrospectiva | Pendientes de la revisión grupal de la rama. |
+
+El Product Backlog estima US17 en 3 SP y US41 en 5 SP. Esas cifras corresponden a las historias completas. La aceptación del alcance de Sprint 4 determinará los puntos que se registren al cierre.
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+| Aspecto | Responsable | Colaboradores | Revisión |
+| --- | --- | --- | --- |
+| Sales (API) | Piero Montes | Darikson, Diego | Contrato, consulta, límites de fecha y aislamiento de empresa. |
+| Sales (frontend) | Darikson Salazar | Piero, Liz | Filtro de fechas y acceso a la boleta desde el resultado. |
+| Procurement y landing | Liz Anahua | Kevin, Diego | Confirmación de recepción, publicación bilingüe del video del equipo. |
+| Integración e informe | Kevin Salazar | Piero, Darikson, Liz | Docker, pruebas, trazabilidad y preparación del despliegue. |
+| Planificación, validación y retrospectiva | Diego Campoblanco | Piero, Darikson, Liz, Kevin | Seguimiento del backlog, revisión de PR, entrevistas y About-the-Team. |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+Estados al corte del 28/11, sujetos a revisión. Los estados se registran en la tabla mientras el equipo crea o habilita el tablero del sprint. Las 58 horas representan estimaciones de tareas.
+
+| ID | US / TS | Tarea y entrega | Est. (h) | Responsable | Estado |
+| --- | --- | --- | ---: | --- | --- |
+| S4-01 | US17 / TS10 | Filtrar `GET /api/v1/sales` por fecha en Lima y documentar los parámetros. | 6 | Piero | To Review |
+| S4-02 | US17 / TS10 | Verificar fechas límite, rango inválido y resultados por empresa. | 4 | Piero | To Review |
+| S4-03 | US41 | Moderar una nueva sesión de validación con operario y adjuntar su ficha y el video. | 4 | Piero | To Do |
+| S4-04 | US17 | Añadir el filtro de fechas bilingüe al historial de ventas. | 6 | Darikson | To Review |
+| S4-05 | US17 / US39 | Probar filtro y boleta en escritorio y móvil y documentar la observación de un dueño o administrador. | 4 | Darikson | In Process · prueba técnica disponible, observación pendiente |
+| S4-06 | US41 / TS30 | Mostrar órdenes pendientes y confirmar el saldo tras una recepción. | 6 | Liz | To Review |
+| S4-07 | Comunicación | Incorporar el About-the-Team a la landing con enlace directo. | 4 | Liz | In Process · sección preparada, enlace final pendiente |
+| S4-08 | Integración | Verificar API y frontend en Docker y repetir el recorrido en Render tras publicar. | 4 | Kevin | In Process · pruebas locales disponibles |
+| S4-09 | Informe | Integrar Sprint 4 y su evidencia en el capítulo V. | 6 | Kevin | To Review |
+| S4-10 | Colaboración | Validar reparto, registrar el tablero y revisar cambios por contexto. | 4 | Diego | In Process · reparto confirmado, tablero y revisión pendientes |
+| S4-11 | Comunicación | Completar retrospectiva, publicar About-the-Team y registrar enlace, duración y pauta. | 6 | Diego | In Process · montaje previo, publicación pendiente |
+| S4-12 | US41 | Moderar otra sesión con un operario y revisar los hallazgos con el equipo. | 4 | Diego | To Do |
+| **Total estimado** | | | **58** | | |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Los incrementos se someten a revisión en `feature-sprint4`. Los commits enlazados usan su fecha de creación en Git y el campo `Sprint-Owner` identifica al responsable acordado de revisar y cerrar cada tarea.
+
+| Tareas | Repositorio | Commit | Cambio verificable |
+| --- | --- | --- | --- |
+| S4-01 | CeTe-Api | [`6593f0c`](https://github.com/Nexxus-ops/CeTe-Api/commit/6593f0c) | Sales traduce `from` y `to` a un intervalo UTC que incluye el día completo en Lima. El repositorio filtra por fecha conservando el alcance de empresa. |
+| S4-02 | CeTe-Api | [`8e27edd`](https://github.com/Nexxus-ops/CeTe-Api/commit/8e27edd) | Pruebas del rango, validación, aislamiento y límites de medianoche. |
+| S4-04 | FrontEnd-CeTe | [`1297e89`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/1297e89) | Filtro bilingüe, contador y acceso a la boleta. La consulta filtrada se mantiene independiente de la lista de ventas que usa Despachos. |
+| S4-06 | FrontEnd-CeTe | [`df4fbbb`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/df4fbbb) | Vista de órdenes pendientes y confirmación del saldo con datos actualizados. El comando de recepción de Procurement conserva las reglas de inventario. |
+| S4-05 / S4-08 | FrontEnd-CeTe | [`19fad31`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/19fad31) | Regresión de filtro, boleta y recepción desde el navegador, con prueba móvil en español. |
+| S4-04 / S4-05 | FrontEnd-CeTe | [`fc7bfd6`](https://github.com/Nexxus-ops/FrontEnd-CeTe/commit/fc7bfd6) | Filas móviles con el botón de boleta visible y prueba de apertura a 390 px. |
+| S4-07 | nexxus-landing-page | [`feca9ac`](https://github.com/Nexxus-ops/nexxus-landing-page/commit/feca9ac) | Sección bilingüe con reproductor bajo demanda y enlace de YouTube. La sección se habilita al ingresar el ID del video definitivo. |
+| S4-09 / S4-10 | Report-CeTe | [`c91bff9`](https://github.com/Nexxus-ops/Report-CeTe/commit/c91bff9) | Inicio local del 18/11 y reparto acordado. La rama del informe incorpora las evidencias del corte. |
+
+El filtro reutiliza los servicios, el agregado `Sale` y el repositorio del contexto Sales. La confirmación de recepción consulta el estado persistido de la orden. Las fronteras DDD, la topología C4 y el esquema de PostgreSQL se mantienen vigentes para el incremento.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+| Escenario | Resultado local | Evidencia |
+| --- | --- | --- |
+| Historial por fecha | La API incluye el día seleccionado en Lima, devuelve vacío fuera del rango y rechaza un rango invertido o una fecha inválida con `422`. Una segunda empresa recibe solo sus resultados. | [Pruebas HTTP](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/api_smoke.py) · [Filtro en escritorio](TF/evidence/sales-date-filter.png) |
+| Filtro móvil y boleta | A 390 px se mostró el filtro en español y el botón de la boleta quedó visible en la fila. La boleta histórica se abrió desde el resultado con ese ancho. | [Filtro en móvil](TF/evidence/sales-date-filter-mobile.png) · [Prueba de navegador](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/fc7bfd6/tests/browser/full-flow.cjs) |
+| Recepción parcial y saldo | La prueba de API recibió 4 de 10, rechazó una cantidad superior al saldo y completó las 6 restantes. El navegador comprobó la vista con un pedido de 2: tras recibir 1 mostró el saldo de 1 y retiró la orden de pendientes al completarla. | [Prueba HTTP](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/api_smoke.py) · [Confirmación en frontend](TF/evidence/purchases-pending.png) |
+| Regresión de flujos | Pasaron la compilación de Vue y las pruebas HTTP, de dominio y de navegador. Cubren stock, autenticación, permisos, boleta, anulaciones y transiciones de despacho con datos ficticios. | [Prueba de dominio](https://github.com/Nexxus-ops/CeTe-Api/blob/8e27edd/tests/Domain/Program.cs) · [Prueba de navegador](https://github.com/Nexxus-ops/FrontEnd-CeTe/blob/fc7bfd6/tests/browser/full-flow.cjs) |
+| Sección de video | En local se comprobó a 390 px la navegación por teclado, los textos en ambos idiomas y el enlace alternativo usando un video de prueba. La sección quedó oculta sin configurar el ID definitivo. | [Cambio de landing](https://github.com/Nexxus-ops/nexxus-landing-page/commit/feca9ac) |
+
+La siguiente ronda debe asociar las tareas con observaciones de usuarios. Para el segmento operativo, Jaime aporta una sesión sobre la aplicación en AV2 y la sesión histórica de Luis corresponde al prototipo. Quedan pendientes dos sesiones nuevas con la aplicación para contar con tres de ese tipo. Las pruebas automáticas y las capturas emplean registros ficticios.
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Scalar se comprobó con la API de Sprint 4 en Docker. Las capturas muestran ejemplos del contrato OpenAPI. Los resultados de las solicitudes HTTP están enlazados en la sección anterior.
+
+| Contexto | Operación | Parámetro, solicitud y respuesta | Evidencia en Scalar |
+| --- | --- | --- | --- |
+| Sales | `GET /api/v1/sales` | `from` y `to` opcionales, en `AAAA-MM-DD` y hora de Lima. Por ejemplo, `?from=2026-11-28&to=2026-11-28`. `200` devuelve un arreglo y `422` informa un formato o rango inválido. | [Historial de ventas](TF/evidence/scalar-sales-range.png) |
+| Sales | `GET /api/v1/sales/{id}/receipt` | El UUID de la venta identifica la boleta. Con el rol adecuado, `200` devuelve sus datos históricos y `404` indica que no está disponible para la empresa. | [Boleta histórica](TF/evidence/scalar-sales-receipt.png) |
+| Procurement | `POST /api/v1/purchases/{id}/receive` | Se envía la cantidad físicamente recibida. `200` confirma la recepción y `422` rechaza una cantidad superior a la pendiente. | [Recepción parcial](TF/evidence/scalar-purchase-receive.png) |
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Entorno | Revisión | Evidencia al corte |
+| --- | --- | --- |
+| API y PostgreSQL en Docker Compose | CeTe-Api `8e27edd` | La API quedó disponible en `127.0.0.1:5080`, PostgreSQL pasó el control de salud y `/health` respondió `healthy`. |
+| Frontend y landing locales | FrontEnd-CeTe `fc7bfd6` y landing `feca9ac` | Compilación de Vue, ejecución integrada en navegador y verificación de la landing servida por HTTP local. |
+| Render | Sprint 4 en revisión | Tras aprobar `feature-sprint4`, publicar la API antes que el frontend y repetir los recorridos de esta sección. Registrar SHA desplegado, fecha, URL y captura. [API](https://cete-api-av2.onrender.com/health) · [Aplicación](https://cete-web-av2.onrender.com/) · [Landing](https://cete-landing-av2.onrender.com/) |
+
+La rama de revisión se publica en GitHub. La promoción a `develop` y a las ramas estables `main` o `master` queda pendiente de la revisión del equipo.
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Diego confirmó el inicio local del 18/11 y aceptó el reparto de la sección 5.2.4.2. La coordinación para revisar cambios une a Piero y Darikson en el contrato de Sales, a Liz y Kevin en la prueba de recepciones y a Diego con Piero en la siguiente ronda de validación. Los nombres del backlog identifican responsabilidades. La autoría de los cambios, la revisión y la aceptación se acreditan con el historial y las evidencias de cada integrante.
+
+Para la retrospectiva, revisar un caso completo desde el hallazgo hasta la prueba: la dificultad para confirmar lo pendiente, `US41`, `S4-06` y la comprobación del saldo en el navegador. Cuando se tengan las sesiones nuevas, registrar también en `5.3` si los operarios identifican el saldo sin ayuda. Quedan por adjuntar el tablero del Sprint 4, los resultados de la revisión del equipo y los enlaces definitivos del About-the-Team.
 
 ## 5.3. Validation Interviews
 

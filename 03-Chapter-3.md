@@ -153,7 +153,7 @@ Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculad
 | 17 | TS09 | TS | GET /api/v1/inventory/{id}/history | US14 | Incluido en US | En revisión |
 | 18 | US40 | US | Registrar orden de compra | **Como** encargado de almacén,<br>**deseo** registrar una orden a un proveedor,<br>**para** organizar el reabastecimiento sin confundirlo con la recepción física. | 5 | En revisión |
 | 19 | TS29 | TS | GET y POST /api/v1/purchases | US40 | Incluido en US | En revisión |
-| 20 | US41 | US | Recibir compra parcialmente | **Como** encargado de almacén,<br>**deseo** registrar entregas parciales,<br>**para** controlar el stock recibido y el saldo de una compra. | 5 | En revisión |
+| 20 | US41 | US | Recibir compra parcialmente | **Como** encargado de almacén,<br>**deseo** registrar entregas parciales,<br>**para** controlar el stock recibido y el saldo de una compra. | 5 | En revisión Sprint 4: confirmación de saldo verificada localmente |
 
 ### 3.3.2. Prioridades 21–40
 
@@ -172,7 +172,7 @@ Los SP propuestos estiman complejidad e incertidumbre, no horas. Las TS vinculad
 | 31 | TS18 | TS | GET /api/v1/analytics/dashboard | US23 | Incluido en US | En revisión |
 | 32 | TS35 | TS | GET /api/v1/integrations/exchange-rates | US23 | Incluido en US | En revisión |
 | 33 | US38 | US | Dashboard: Panel de Resumen de Inventario | **Como** dueño,<br>**deseo** ver una sección en el dashboard que liste rápidamente los productos próximos a agotarse,<br>**para** tomar decisiones inmediatas de reabastecimiento. | 2 | En revisión |
-| 34 | US17 | US | Historial de Ventas | **Como** participante autorizado,<br>**deseo** consultar transacciones pasadas,<br>**para** llevar el control de ingresos diarios. | 3 | Parcial: filtro de fechas pendiente |
+| 34 | US17 | US | Historial de Ventas | **Como** participante autorizado,<br>**deseo** consultar transacciones pasadas,<br>**para** llevar el control de ingresos diarios. | 3 | En revisión Sprint 4: filtro de fechas disponible en la rama de revisión |
 | 35 | TS10 | TS | GET /api/v1/sales | US17 | Incluido en US | En revisión |
 | 36 | US18 | US | Anulación de Venta | **Como** dueño,<br>**deseo** revertir una venta equivocada,<br>**para** corregir métricas y devolver stock. | 5 | En revisión |
 | 37 | TS13 | TS | PATCH /api/v1/sales/{id}/cancel | US18 | Incluido en US | En revisión |
