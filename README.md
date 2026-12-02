@@ -390,15 +390,15 @@ Nuestra startup nace de la experiencia directa de sus fundadores lidiando con in
 
 Tradicionalmente, este sector gestiona su cadena de suministro mediante métodos empíricos (cuadernos, apuntes a mano) o archivos de Excel aislados, lo que provoca pérdida de tiempo, extravío de mercadería y falta de trazabilidad. Frente a esto, nuestra startup, Nexxus, se dedica a desarrollar soluciones de software B2B (Business-to-Business) ágiles y generalizables que democraticen la digitalización. Nuestro producto estrella, CeTe (Celer Tech), es el reflejo de esta visión.
 
-> **Misión:** Democratizar el acceso a la tecnología para las MYPES latinoamericanas, proporcionando herramientas digitales intuitivas y centralizadas que optimicen su cadena de suministro y les permitan competir con mayor eficiencia en el mercado.
->
-> **Visión:** Convertirnos en el aliado tecnológico líder (el "sistema nervioso central") de la logística y operaciones para pequeñas y medianas empresas, escalando nuestras plataformas hacia la integración con tecnologías avanzadas como el Internet de las Cosas (IoT).
->
-> **Valores:**
->* **Empatía:** Entendemos los problemas de nuestros usuarios porque los hemos vivido en carne propia.
->* **Innovación adaptable:** Creamos soluciones que se amoldan a la realidad y tamaño de cada negocio, no al revés.
->* **Transparencia:** Promovemos la claridad de la información tanto en el interior de nuestra startup como en las operaciones de nuestros clientes.
->* **Eficiencia:** Buscamos hacer más con menos, eliminando los procesos repetitivos y manuales.
+**Misión:** Democratizar el acceso a la tecnología para las MYPES latinoamericanas, proporcionando herramientas digitales intuitivas y centralizadas que optimicen su cadena de suministro y les permitan competir con mayor eficiencia en el mercado.
+
+**Visión:** Convertirnos en el aliado tecnológico líder (el "sistema nervioso central") de la logística y operaciones para pequeñas y medianas empresas, escalando nuestras plataformas hacia la integración con tecnologías avanzadas como el Internet de las Cosas (IoT).
+
+**Valores:**
+* **Empatía:** Entendemos los problemas de nuestros usuarios porque los hemos vivido en carne propia.
+* **Innovación adaptable:** Creamos soluciones que se amoldan a la realidad y tamaño de cada negocio, no al revés.
+* **Transparencia:** Promovemos la claridad de la información tanto en el interior de nuestra startup como en las operaciones de nuestros clientes.
+* **Eficiencia:** Buscamos hacer más con menos, eliminando los procesos repetitivos y manuales.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
@@ -486,15 +486,15 @@ Con el objetivo de cerrar esta brecha, surge CeTe como un ecosistema digital baj
 
 Aplicando la estructura sugerida por el marco de trabajo Lean UX (Brand new initiative), definimos el problema transversal para todos nuestros segmentos objetivo:
 
-> **The current state of** the supply chain and warehouse management in diverse MSEs (restaurants, textile, food consortiums) **has focused mainly on** rudimentary manual methods like physical notebooks or isolated Excel sheets to record what is bought, what is delivered, and the quantities.
->
-> **What existing products/services fail to address is** the need for an adaptable, generalized, and intuitive web template system that eliminates manual counting without requiring complex and expensive ERP setups.
->
-> **Our product/service will address this gap by** offering "CeTe", an agile SaaS platform that acts as the central nervous system for businesses, unifying warehouse management, sales, and dispatch in one place.
->
-> **Our initial focus will be** business owners and logistics managers in sectors suffering from manual chaos.
->
-> **We'll know we are successful when we see** a daily adoption of the system replacing notebooks, a significant reduction in time spent searching for or counting merchandise, and clear visibility of goods' destinations.
+El estado actual de la cadena de suministro y la gestión de almacenes en diversas PYMES (restaurantes, textiles, consorcios alimentarios) se ha centrado principalmente en métodos manuales rudimentarios, como cuadernos físicos u hojas de cálculo aisladas de Excel, para registrar lo que se compra, lo que se entrega y las cantidades.
+
+Lo que los productos/servicios existentes no logran abordar es la necesidad de un sistema de plantillas web adaptable, generalizado e intuitivo que elimine el conteo manual sin requerir configuraciones ERP complejas y costosas.
+
+Nuestro producto/servicio abordará esta necesidad ofreciendo "CeTe", una plataforma SaaS ágil que actúa como el sistema nervioso central de las empresas, unificando la gestión de almacenes, ventas y envíos en un solo lugar.
+
+Nos centraremos inicialmente en propietarios de negocios y gerentes de logística de sectores que sufren de caos en sus procesos manuales.
+
+Sabremos que hemos tenido éxito cuando veamos una adopción diaria del sistema que reemplace las libretas, una reducción significativa del tiempo dedicado a buscar o contar mercancía y una visibilidad clara del destino de los productos.
 
 #### 1.2.2.2. Lean UX Assumptions
 
@@ -525,16 +525,17 @@ A partir de la discusión del equipo, planteamos las siguientes creencias. Son s
 Para validar nuestros Feature Assumptions, planteamos las siguientes hipótesis:
 
 * **Hypothesis 1:**
-    * **We believe we will achieve** a massive reduction in time lost searching and counting inventory
-    * **If** warehouse and logistics staff
-    * **Attain** the ability to record entries and dispatches digitally in seconds, abandoning notebooks
-    * **With** a centralized, highly intuitive inbound/outbound module.
+
+    * **Creemos que** lograremos una reducción drástica del tiempo perdido buscando y contando inventario
+    * **Si** el personal de almacén y logística
+    * **Obtiene** la capacidad de registrar entradas y envíos digitalmente en segundos, abandonando las libretas
+    * **Con** un módulo de entrada/salida centralizado y altamente intuitivo.
 
 * **Hypothesis 2:**
-    * **We believe we will achieve** high trust and subscription retention from business owners
-    * **If** SME owners and managers
-    * **Attain** the peace of mind of knowing exactly where their merchandise is and if they are making a profit
-    * **With** a real-time dashboard acting as the central nervous system of their business.
+    * **Creemos que lograremos** una alta confianza y retención de suscriptores por parte de los dueños de negocios
+    * **Si** los dueños y gerentes de pymes
+    * **Obtienen** la tranquilidad de saber exactamente dónde está su mercancía y si están obteniendo ganancias
+    * **Con** un panel de control en tiempo real que actúa como el sistema nervioso central de su negocio.
 
 #### 1.2.2.4. Lean UX Canvas
 
