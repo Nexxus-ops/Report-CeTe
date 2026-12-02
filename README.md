@@ -2904,4 +2904,3 @@ El contenido del About-the-Team abarca el proceso de trabajo de Nexxus, las deci
 * **Repositorio de Landing Page:** https://github.com/Nexxus-ops/nexxus-landing-page.git
 * **About-the-Product AV2 publicado (aprox. 2:20):** https://youtu.be/V49TZ5P5Rsk
 * **Promocional introductorio histórico de 10 segundos:** https://youtu.be/EBS8s4CFWRo
-* **Carpeta registrada de evidencias (no acredita About-the-Team publicado):** https://drive.google.com/drive/folders/1xVEEo9wgbIuEtw1UIYaJLxzBtxMa2upI?usp=sharing
